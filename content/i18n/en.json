@@ -1,0 +1,3102 @@
+{
+ "lang": "en",
+ "dir": "ltr",
+ "locale": "en_US",
+ "ui": {
+  "nav": {
+   "videoTools": "Video Tools",
+   "photoTools": "Photo Tools",
+   "storyTools": "Story Tools",
+   "audio": "Audio",
+   "batch": "Batch",
+   "guides": "Guides",
+   "blog": "Blog",
+   "howItWorks": "How It Works",
+   "home": "Home",
+   "tools": "Tools",
+   "menu": "Menu",
+   "close": "Close",
+   "themeToggle": "Toggle color theme",
+   "breadcrumb": "Breadcrumb",
+   "profile": "Profile",
+   "more": "More",
+   "theme": "Theme",
+   "themeLight": "Light",
+   "themeDark": "Dark"
+  },
+  "toolNav": {
+   "instagram-video-downloader": "Video Downloader",
+   "instagram-reels-downloader": "Reels Downloader",
+   "instagram-hd-video-downloader": "HD Video Downloader",
+   "instagram-igtv-downloader": "IGTV Downloader",
+   "instagram-thumbnail-downloader": "Thumbnail Downloader",
+   "instagram-photo-downloader": "Photo Downloader",
+   "instagram-carousel-downloader": "Carousel Downloader",
+   "instagram-post-downloader": "Post Downloader",
+   "instagram-dp-downloader": "DP Downloader",
+   "instagram-profile-downloader": "Profile Downloader",
+   "instagram-story-downloader": "Story Downloader",
+   "instagram-highlight-downloader": "Highlight Downloader",
+   "instagram-story-viewer": "Story Viewer",
+   "instagram-highlights-viewer": "Highlights Viewer",
+   "instagram-live-video-downloader": "Live Video Downloader",
+   "instagram-audio-downloader": "Audio Downloader",
+   "instagram-batch-downloader": "Batch Downloader",
+   "instagram-caption-extractor": "Caption Extractor"
+  },
+  "footer": {
+   "brandLine": "Paste a link. DL Genie brings your video — any public Instagram video, Reel, photo, Story, or profile picture, free in your browser, at the quality Instagram actually stores.",
+   "toolsH": "Tools",
+   "guidesH": "Guides",
+   "companyH": "Company",
+   "legalH": "Legal",
+   "about": "About",
+   "howItWorks": "How It Works",
+   "contact": "Contact",
+   "blog": "Blog",
+   "privacy": "Privacy Policy",
+   "terms": "Terms",
+   "dmca": "DMCA",
+   "rss": "RSS Feed",
+   "rights": "© 2027 DL Genie. All rights reserved."
+  },
+  "smart": {
+   "placeholder": "Paste Instagram link or username",
+   "placeholderShort": "Paste Instagram link",
+   "aria": "Instagram link or username",
+   "ariaShort": "Instagram link",
+   "paste": "Paste",
+   "download": "Download",
+   "grab": "Grab",
+   "fetching": "Fetching from Instagram…",
+   "steps": [
+    "Fetching",
+    "Preview ready",
+    "Saved"
+   ],
+   "qualityLabel": "Quality picker",
+   "qualityNote": "choose after fetching",
+   "batchQualityLabel": "Batch quality",
+   "batchQualityChip": "Highest available",
+   "batchQualityNote": "saved for every link",
+   "trust": [
+    "No login",
+    "No watermark added",
+    "Public links only",
+    "Files never stored"
+   ],
+   "detect": {
+    "reel": "Reel detected",
+    "video": "Video detected",
+    "post": "Post detected",
+    "story": "Story detected",
+    "highlight": "Highlight detected",
+    "profile": "Profile detected",
+    "link": "Instagram link detected"
+   },
+   "chooseQuality": "Choose quality",
+   "downloadVideo": "Download Video",
+   "downloadPhoto": "Download Photo",
+   "downloadCover": "Download Cover",
+   "downloadAudio": "Download Audio (WAV)",
+   "downloadAllZip": "Download All (ZIP)",
+   "downloadCurrent": "Download Current",
+   "downloadAgain": "Download again",
+   "zipAgain": "ZIP saved — download again",
+   "tryAgain": "Try again",
+   "copyCaption": "Copy caption",
+   "copyLink": "Copy link",
+   "copied": "Copied ✓",
+   "selectManual": "Select and copy manually",
+   "saved": "Saved ✓",
+   "saving": "Saving… check your Downloads folder (on iPhone: Files → Downloads).",
+   "checkingFile": "Checking the file…",
+   "extractingAudio": "Extracting audio in your browser… this can take a few seconds.",
+   "audioSavedNote": "Audio saved as WAV. WAV keeps full quality and plays everywhere; most editors and phones accept it directly.",
+   "preparingZip": "Preparing ZIP in your browser…",
+   "preparingZipShort": "Preparing ZIP…",
+   "zipSavedAll": "ZIP saved with every slide inside.",
+   "zipSavedSome": "ZIP saved with {saved} of {total} files. {failed} could not be fetched. Use the individual buttons for those.",
+   "zipFailed": "ZIP failed — use the individual buttons",
+   "couldNotFetch": "Could not fetch this link.",
+   "noService": "Could not reach the download service. Check your connection, then try again.",
+   "noFile": "Could not reach the file. Check your connection and try the download again.",
+   "serviceBad": "The download service did not respond properly (HTTP {status}). If this keeps happening, the service may still be deploying — wait a minute and try again.",
+   "errorCode": "Error code: {code}",
+   "oneSizeNote": "Instagram stores this {kind} at one size — {label} is the original file, so there is nothing bigger to pick.",
+   "kindVideo": "video",
+   "kindPhoto": "photo",
+   "slide": "Slide {n}",
+   "slideOf": "{n} of {total}",
+   "prev": "Previous",
+   "next": "Next",
+   "mediaPreview": "Instagram media preview",
+   "coverPreview": "Video cover preview",
+   "publicWord": "public",
+   "imageWord": "Image",
+   "videoWord": "Video",
+   "originalWord": "Original",
+   "recentsH": "Recent links on this device",
+   "recentsClear": "Clear list",
+   "useAgain": "Use again",
+   "batch": {
+    "label": "Instagram links, one per line (up to 10)",
+    "hint": "Links and usernames both work. Each line is detected and fetched on its own.",
+    "fetchAll": "Fetch All",
+    "zipAll": "Download All as ZIP",
+    "fetchingLink": "Fetching link {n} of {total}…",
+    "needOne": "Paste at least one Instagram link — one link per line, up to 10 links.",
+    "onlyFirst5": "Only the first 10 links were processed. Run the rest as a second batch.",
+    "notIg": "Not an Instagram link or username — skipped. (INVALID_URL)",
+    "savedCount": "Saved {saved} of {total} files."
+   },
+   "viewer": {
+    "watchH": "Watch here first",
+    "downloadThis": "Download this item"
+   },
+   "pasteFirst": "Paste an Instagram link first — a post, Reel, Story, Highlight, profile link, or a username.",
+   "notIgLink": "That does not look like an Instagram link or username. Copy the link from Instagram with Share → Copy link, then paste it here.",
+   "noFileFound": "No downloadable file was found for that link. It may be private, deleted, or a Story that has already expired.",
+   "expiredLink": "That file link has expired (Instagram links last a short time). Fetch the post again to get a fresh one.",
+   "previewFailed": "The preview could not play here, but the download button below still saves the full video.",
+   "zipBuildFailed": "ZIP could not be built here. Download each slide on its own instead — every slide button above still works.",
+   "audioFailed": "Audio extraction did not work for this clip — it may have no audio track, or the browser could not decode it. Download the MP4 instead; the sound is inside the video file.",
+   "captionH": "Caption",
+   "downloadMp4": "Download MP4",
+   "downloadImage": "Download Image",
+   "batchQualityNoteLong": "Batch saves the highest quality Instagram stores for each link. For a smaller size, open the link in a single downloader and pick a quality there.",
+   "zipSavedCount": "ZIP saved ({saved}/{total} files) — download again",
+   "zipSavedSlides": "ZIP saved with {saved} of {total} slides — {failed} could not be fetched. Use the individual buttons for those.",
+   "fileWord": "file",
+   "filesWord": "files",
+   "mediaWord": "media",
+   "qualityNoteLong": "Every quality option above is a real file Instagram stores for this post — pick 1080 HD, 720 HD, 640, or any size offered, and the download saves exactly that file. Labels come from the actual file (video dimensions are read from the MP4 itself, not the cover image) and sizes are real — no inflated \"4K\" claims. Download only media you created, have permission to keep, or save for personal viewing.",
+   "extract": "Extract",
+   "extractsLabel": "Extracts",
+   "captionChip": "Caption",
+   "hashtagsChip": "Hashtags",
+   "mentionsChip": "Mentions",
+   "copyTapNote": "copy in one tap"
+  },
+  "common": {
+   "supportedH": "Supported links",
+   "limitsH": "Honest limits",
+   "moreTools": "More tools",
+   "moreToolsSub": "Every tool uses the same smart box: paste a link or username and the right fetch starts on its own.",
+   "relatedTools": "Related tools",
+   "relatedGuides": "Related guides",
+   "relatedPosts": "Related posts",
+   "readGuide": "Read guide",
+   "minRead": "{n} min read",
+   "updatedOn": "Updated {date}",
+   "tocH": "Contents",
+   "shareH": "Share",
+   "prevPost": "Previous post",
+   "nextPost": "Next post",
+   "allArticles": "All articles",
+   "showing": "Showing {n} articles",
+   "articlesCount": "{n} articles",
+   "rssFeed": "RSS feed",
+   "filterAria": "Filter articles by category",
+   "joinerOr": "or just",
+   "joinerAnd": "and",
+   "openTool": "Open the tool",
+   "startGrabbing": "Start grabbing",
+   "privateLink": "Why private posts can't be downloaded"
+  },
+  "notFound": {
+   "title": "Page Not Found | DL Genie",
+   "meta": "That page does not exist on DL Genie. Open the Instagram downloader and grab any public video, Reel, or photo instead.",
+   "h1": "That link grabbed nothing",
+   "sub": "The address you opened does not exist on DL Genie. The tools below will get you where you meant to go.",
+   "cta": "Open the Downloader"
+  },
+  "guidesIndex": {
+   "title": "Instagram Downloader Guides & How-Tos (2027) | DL Genie",
+   "meta": "Instagram downloader guides for 2027: download Reels on iPhone, save photos full size, carousels, MP3 audio, Stories without an account, plus fixes.",
+   "h1": "Instagram Downloader Guides",
+   "sub": "These Instagram downloader guides walk through every save, step by step — phone and computer, quality checks included.",
+   "cardsH2": "Instagram downloader guides, step by step"
+  },
+  "blogIndex": {
+   "title": "Instagram Downloader Blog – Tips & Guides | DL Genie",
+   "meta": "Instagram downloader tips and guides: save Reels in HD, fix video quality, download carousels and more — practical how-tos from the DL Genie team.",
+   "h1a": "Instagram Downloader",
+   "h1b": "Blog",
+   "sub": "The Instagram downloader blog: practical guides, quality explainers, and fixes — written from real testing, updated for 2027.",
+   "cardsH2": "Latest from the Instagram downloader blog"
+  },
+  "strip": {
+   "label": "Popular tools",
+   "video": "Video",
+   "reels": "Reels",
+   "photo": "Photo",
+   "story": "Story",
+   "carousel": "Carousel",
+   "audio": "Audio",
+   "dp": "DP",
+   "batch": "Batch",
+   "profile": "Profile",
+   "captions": "Captions"
+  }
+ },
+ "home": {
+  "title": "Instagram Downloader – Videos, Reels, Photos Free | DL Genie",
+  "meta": "Download Instagram videos, Reels, photos and Stories free in HD. Paste a link, pick 1080, 720 or 640 quality and save in seconds — no login.",
+  "badge": "Free · No login · True quality labels",
+  "h1a": "Instagram Downloader for",
+  "h1b": "Videos, Reels & Photos",
+  "sub": "DL Genie is a free Instagram downloader: paste a link — or just a username. The smart box detects what you pasted, fetches the media, and lets you pick the quality: **1080 HD, 720, or 640**. Real resolution and file size shown before you save. Free, no login, no watermark added.",
+  "hint": "Tip: press Ctrl+V anywhere here and the link grabs itself. After fetching, pick 1080 HD, 720, or 640 quality before saving.",
+  "phone": {
+   "pastePh": "Paste link…",
+   "saved": "Saved to your device",
+   "quality": "1080 HD · 720 × 1280"
+  },
+  "float": {
+   "qualityH": "Quality picker",
+   "saved": "Saved ✓",
+   "noLogin": "No login needed"
+  },
+  "marquee": [
+   "Reels",
+   "Videos",
+   "Photos",
+   "Carousels",
+   "Stories",
+   "Highlights",
+   "MP3 Audio",
+   "Profile DP",
+   "Thumbnails",
+   "Batch ZIP"
+  ],
+  "secs": {
+   "tools": {
+    "h": "Every Instagram downloader tool in one place",
+    "sub": "Seventeen focused tools, one smart box. Pick the format you need, or start from the homepage box and let detection sort it out."
+   },
+   "how": {
+    "h": "How downloading works",
+    "sub": "Copy, paste, save. The same three steps on every tool, on phone and computer."
+   },
+   "honest": {
+    "h": "Honest by design",
+    "sub": "No fake ratings, no invented 4K, no login walls of our own. What Instagram stores is what you get — labeled truthfully."
+   },
+   "guides": {
+    "h": "Guides that actually help",
+    "sub": "Step-by-step walkthroughs for iPhone, quality, carousels, and the failures nobody explains."
+   },
+   "blog": {
+    "h": "Latest from the blog",
+    "sub": "Fresh, practical notes on saving Instagram media well."
+   },
+   "faq": {
+    "h": "Common questions",
+    "sub": "Straight answers, including the limits."
+   }
+  },
+  "groups": [
+   {
+    "label": "Video tools",
+    "tools": [
+     "instagram-video-downloader",
+     "instagram-reels-downloader",
+     "instagram-audio-downloader",
+     "instagram-thumbnail-downloader",
+     "instagram-hd-video-downloader",
+     "instagram-igtv-downloader",
+     "instagram-live-video-downloader"
+    ]
+   },
+   {
+    "label": "Photo tools",
+    "tools": [
+     "instagram-photo-downloader",
+     "instagram-carousel-downloader",
+     "instagram-post-downloader",
+     "instagram-dp-downloader",
+     "instagram-profile-downloader",
+     "instagram-caption-extractor"
+    ]
+   },
+   {
+    "label": "Story tools",
+    "tools": [
+     "instagram-story-downloader",
+     "instagram-highlight-downloader",
+     "instagram-story-viewer",
+     "instagram-highlights-viewer"
+    ]
+   },
+   {
+    "label": "Batch tools",
+    "tools": [
+     "instagram-batch-downloader"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "h": "Copy the link",
+    "p": "In Instagram, open the public post, Reel, or Story, tap Share, and choose Copy link. A username works too."
+   },
+   {
+    "h": "Paste and preview",
+    "p": "Paste into the box. The media loads with its real resolution, file size, and caption ready to copy."
+   },
+   {
+    "h": "Save the file",
+    "p": "Download the MP4, image, cover, audio, or a ZIP of slides. Files save straight to your device."
+   }
+  ],
+  "feats": [
+   {
+    "h": "Never asks for a password",
+    "p": "No login fields anywhere. Public media needs no account, and your Instagram credentials stay yours."
+   },
+   {
+    "h": "True quality labels",
+    "p": "Resolution and file size come from the real file. If Instagram stored 720p, the label says 720p."
+   },
+   {
+    "h": "No fake buttons",
+    "p": "Every button does what it says. Failures explain themselves: private account, expired Story, or Instagram busy."
+   },
+   {
+    "h": "Files never stored",
+    "p": "Media passes from Instagram to your device. Nothing you download is kept on a server here."
+   }
+  ],
+  "batchHl": {
+   "h1": "Ten links at once.",
+   "h2": "One ZIP home.",
+   "p": "Batch downloading usually hides inside paid apps. Here it is free in the browser: paste up to 10 links, fetch them together, and pack every file — carousel slides included — into a single archive.",
+   "cta": "Open the Batch Downloader",
+   "rows": [
+    "Reel link — fetched, 1080 × 1920",
+    "Carousel — 6 slides ready",
+    "Photo post — full size"
+   ]
+  },
+  "faqs": [
+   {
+    "q": "How do I download an Instagram video or Reel?",
+    "a": "Copy the link in Instagram (Share → Copy link), paste it into the box above, and press Download. The preview shows the real resolution and file size, then the MP4 saves to your device. Photos, carousels, Stories, and profile pictures work the same way."
+   },
+   {
+    "q": "Do I need an Instagram account or login?",
+    "a": "No. DL Genie never asks for your Instagram password and needs no account of any kind. Public links fetch on their own — if a downloader site asks you to log in, leave it."
+   },
+   {
+    "q": "Is DL Genie free?",
+    "a": "Yes. Every tool is free, including batch downloads and ZIP packing. There is no premium tier hiding the good buttons."
+   },
+   {
+    "q": "What quality will my download be?",
+    "a": "Every quality Instagram stores for that post, shown as 1080 HD, 720, or 640 options with the true resolution and file size from the actual file. Pick the size you want — nothing here claims inflated quality numbers."
+   },
+   {
+    "q": "Can I download from private accounts?",
+    "a": "No. Private accounts, close-friends Stories, and deleted posts cannot be fetched by any public tool. That limit protects creators — including your own private content."
+   },
+   {
+    "q": "Are my downloads stored or tracked?",
+    "a": "Media files are never stored on a server here. The recent-links list lives only in your own browser storage, on your device, and you can clear it any time. The privacy policy spells out exactly what happens to a link you paste."
+   },
+   {
+    "q": "Can I download several links at once?",
+    "a": "Yes. The batch downloader fetches up to 10 links in one run and can pack every file into a single ZIP."
+   }
+  ]
+ },
+ "tools": {
+  "instagram-video-downloader": {
+   "title": "Instagram Video Downloader – Save MP4 in HD Free | DL Genie",
+   "meta": "Download Instagram videos as MP4 with sound, free and in HD. Paste a public video link, preview the true resolution and size, then save — no login.",
+   "h1": "Instagram Video Downloader",
+   "sub": "This Instagram video downloader saves public videos as MP4 files with their sound intact. save any public Instagram video as an MP4 with its sound intact. Feed clips, long videos, and old /tv/ links all work in the same box — preview first, then download the best file Instagram stores.",
+   "hint": "Works with post, Reel, and long-video links from public accounts. Paste a link and the preview appears automatically.",
+   "navLabel": "Video Downloader",
+   "cardName": "Instagram Video Downloader",
+   "cardDesc": "Save feed videos and long clips as MP4 with sound, at the best quality Instagram stores.",
+   "stepsH2": "How to use the Instagram video downloader",
+   "stepsSub": "Three steps, under a minute, on phone or computer. No account and no app install at any point.",
+   "steps": [
+    {
+     "h": "Copy the video link",
+     "p": "Open the public video in Instagram, tap the share arrow or the three-dot menu, and choose Copy link."
+    },
+    {
+     "h": "Paste it here",
+     "p": "Drop the link into the box above. The preview loads on its own and shows the real resolution and file size."
+    },
+    {
+     "h": "Save the MP4",
+     "p": "Press Download MP4. The file saves to your Downloads folder with the soundtrack included."
+    }
+   ],
+   "featsH2": "What the Video Downloader gives you",
+   "featsSub": "Built for public media, honest about quality, and clear about the limits — the same rules on every tool here.",
+   "feats": [
+    {
+     "h": "MP4 with sound",
+     "p": "Video and audio stay together in one file, ready for any player or editor."
+    },
+    {
+     "h": "True quality labels",
+     "p": "The preview shows the actual resolution and file size of the stored file — no invented numbers."
+    },
+    {
+     "h": "No login, ever",
+     "p": "Your Instagram password is never asked for. Public links need no account at all."
+    },
+    {
+     "h": "No watermark added",
+     "p": "DL Genie stamps nothing on your file. A watermark the creator baked in stays, as it should."
+    }
+   ],
+   "supported": [
+    {
+     "codes": [
+      "instagram.com/p/…"
+     ],
+     "joiner": "",
+     "desc": "Photo, video, or carousel post. Extra tracking text after the link is ignored."
+    },
+    {
+     "codes": [
+      "instagram.com/reel/…"
+     ],
+     "joiner": "",
+     "desc": "A Reel. Save the MP4, the cover image, or the audio."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/name/…"
+     ],
+     "joiner": "",
+     "desc": "An active public Story. It disappears when Instagram removes it."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/highlights/…"
+     ],
+     "joiner": "",
+     "desc": "A pinned Highlight collection from a public account."
+    },
+    {
+     "codes": [
+      "instagram.com/name",
+      "name"
+     ],
+     "joiner": "or just",
+     "desc": "A public profile. The smart box reads the profile picture from the link or username."
+    },
+    {
+     "codes": [
+      "instagr.am/…",
+      "ig.me/…"
+     ],
+     "joiner": "and",
+     "desc": "Short links copied from the Instagram app work the same way."
+    }
+   ],
+   "limits": [
+    "Private accounts, close-friends Stories, and deleted posts cannot be fetched — by any public tool.",
+    "Quality stops at the best file Instagram stores. Nothing here upscales or invents a sharper copy.",
+    "Stories expire after 24 hours. When Instagram removes one, it is gone here too.",
+    "Instagram sometimes limits requests at busy times. A short wait and a retry usually clears it."
+   ],
+   "faqH2": "Questions about the Video Downloader",
+   "faqSub": "Straight answers, including the limits. Still stuck? The fixes guide walks through the common failures step by step.",
+   "faqs": [
+    {
+     "q": "How do I download an Instagram video?",
+     "a": "Copy the link from Instagram (Share → Copy link), paste it into the box above, wait for the preview, then press Download MP4. The whole flow takes under a minute on phone or computer."
+    },
+    {
+     "q": "Does the video keep its sound?",
+     "a": "Yes. The MP4 carries the original soundtrack. If you only want the sound, the audio button on the result pulls the soundtrack out on its own."
+    },
+    {
+     "q": "What quality will I get?",
+     "a": "The best file Instagram stored for that post, shown with its real resolution and size before you download. Instagram compresses every upload, so no tool can return the creator's original camera file."
+    },
+    {
+     "q": "Can I download videos from private accounts?",
+     "a": "No. Private accounts, deleted posts, and login-only media cannot be fetched by any public tool. If a site promises private downloads, it is after your password — never type it there."
+    },
+    {
+     "q": "Is downloading Instagram videos free?",
+     "a": "Yes. Every tool here is free, with no account and no watermark added to your file."
+    },
+    {
+     "q": "Where does the video save on iPhone?",
+     "a": "Safari saves it to the Files app, in Downloads. Open the file, tap Share, then Save Video to move it into Photos."
+    }
+   ]
+  },
+  "instagram-reels-downloader": {
+   "title": "Instagram Reels Downloader – Download Reels HD | DL Genie",
+   "meta": "Download Instagram Reels in HD as MP4 with audio. Paste a Reel link, check the real resolution, and save free in seconds — no login, no watermark added.",
+   "h1": "Instagram Reels Downloader",
+   "sub": "This Instagram Reels downloader saves public Reels as vertical MP4 files with their music and sound. save public Reels as vertical MP4 files with their music and sound. Preview the clip first, check the true resolution, then download — or grab just the cover image or the audio.",
+   "hint": "Paste a Reel link from a public account. The box detects Reels automatically and starts fetching right away.",
+   "navLabel": "Reels Downloader",
+   "cardName": "Instagram Reels Downloader",
+   "cardDesc": "Save public Reels as vertical MP4, grab the cover image, or pull the audio out.",
+   "stepsH2": "How to use the Instagram reels downloader",
+   "stepsSub": "Three steps, under a minute, on phone or computer. No account and no app install at any point.",
+   "steps": [
+    {
+     "h": "Copy the Reel link",
+     "p": "In Instagram, open the Reel, tap the share arrow, and choose Copy link."
+    },
+    {
+     "h": "Paste and preview",
+     "p": "Paste the link above. The vertical preview appears with its real resolution and file size."
+    },
+    {
+     "h": "Save MP4, cover, or audio",
+     "p": "Download the full MP4, the cover image, or the soundtrack on its own — your choice."
+    }
+   ],
+   "featsH2": "What the Reels Downloader gives you",
+   "featsSub": "Built for public media, honest about quality, and clear about the limits — the same rules on every tool here.",
+   "feats": [
+    {
+     "h": "Vertical MP4, audio included",
+     "p": "The Reel saves in its original vertical shape with music and voice intact."
+    },
+    {
+     "h": "Cover image included",
+     "p": "Every result offers the Reel's cover frame as a separate image download."
+    },
+    {
+     "h": "Audio extraction",
+     "p": "Pull the soundtrack out of the clip when the sound is all you need."
+    },
+    {
+     "h": "Phone-friendly flow",
+     "p": "Copy in the app, paste in the browser, save. No app install and no account."
+    }
+   ],
+   "supported": [
+    {
+     "codes": [
+      "instagram.com/p/…"
+     ],
+     "joiner": "",
+     "desc": "Photo, video, or carousel post. Extra tracking text after the link is ignored."
+    },
+    {
+     "codes": [
+      "instagram.com/reel/…"
+     ],
+     "joiner": "",
+     "desc": "A Reel. Save the MP4, the cover image, or the audio."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/name/…"
+     ],
+     "joiner": "",
+     "desc": "An active public Story. It disappears when Instagram removes it."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/highlights/…"
+     ],
+     "joiner": "",
+     "desc": "A pinned Highlight collection from a public account."
+    },
+    {
+     "codes": [
+      "instagram.com/name",
+      "name"
+     ],
+     "joiner": "or just",
+     "desc": "A public profile. The smart box reads the profile picture from the link or username."
+    },
+    {
+     "codes": [
+      "instagr.am/…",
+      "ig.me/…"
+     ],
+     "joiner": "and",
+     "desc": "Short links copied from the Instagram app work the same way."
+    }
+   ],
+   "limits": [
+    "Private accounts, close-friends Stories, and deleted posts cannot be fetched — by any public tool.",
+    "Quality stops at the best file Instagram stores. Nothing here upscales or invents a sharper copy.",
+    "Stories expire after 24 hours. When Instagram removes one, it is gone here too.",
+    "Instagram sometimes limits requests at busy times. A short wait and a retry usually clears it."
+   ],
+   "faqH2": "Questions about the Reels Downloader",
+   "faqSub": "Straight answers, including the limits. Still stuck? The fixes guide walks through the common failures step by step.",
+   "faqs": [
+    {
+     "q": "How do I download a Reel on iPhone?",
+     "a": "Copy the Reel link in the Instagram app, paste it here in Safari, tap Download MP4, then open Files → Downloads and use Share → Save Video to move it into Photos. The iPhone guide walks through every tap."
+    },
+    {
+     "q": "Does the downloaded Reel keep its music?",
+     "a": "Yes, the MP4 includes the soundtrack exactly as stored. The separate audio button extracts the sound alone if you prefer."
+    },
+    {
+     "q": "Will the Reel have a watermark?",
+     "a": "DL Genie adds no watermark. If the creator placed their own name or logo inside the video, that stays — it is part of their file."
+    },
+    {
+     "q": "What resolution do Reels download in?",
+     "a": "Instagram stores most Reels at 1080 × 1920. The preview shows the real resolution and size of the file you are about to save, so there are no surprises."
+    },
+    {
+     "q": "Can I save a Reel from a private account?",
+     "a": "No. Only public Reels can be fetched. Private accounts stay private — that boundary protects every creator, including you."
+    },
+    {
+     "q": "Can I download several Reels at once?",
+     "a": "Yes — the batch downloader takes up to 10 links at a time and can pack everything into one ZIP."
+    }
+   ]
+  },
+  "instagram-photo-downloader": {
+   "title": "Instagram Photo Downloader – Full Size HD | DL Genie",
+   "meta": "Download Instagram photos at full size, free. Paste a public photo link and save the original image in seconds — no screenshot, no login needed.",
+   "h1": "Instagram Photo Downloader",
+   "sub": "This Instagram photo downloader saves public photos at the largest size Instagram stores. save public Instagram photos at the largest size Instagram stores — the real image file, not a screenshot. Paste a photo link and download the full-size picture in seconds.",
+   "hint": "Paste a public photo post link. Carousel posts work too — every slide gets its own download button.",
+   "navLabel": "Photo Downloader",
+   "cardName": "Instagram Photo Downloader",
+   "cardDesc": "Save public photos at the largest size Instagram stores — no screenshot, no cropping.",
+   "stepsH2": "How to use the Instagram photo downloader",
+   "stepsSub": "Three steps, under a minute, on phone or computer. No account and no app install at any point.",
+   "steps": [
+    {
+     "h": "Copy the photo link",
+     "p": "Open the public photo in Instagram and choose Copy link from the share menu."
+    },
+    {
+     "h": "Paste and check the size",
+     "p": "The preview shows the image with its real pixel dimensions and file size."
+    },
+    {
+     "h": "Save the image",
+     "p": "Press Download Image. The full-size file saves to your device, ready to keep or edit."
+    }
+   ],
+   "featsH2": "What the Photo Downloader gives you",
+   "featsSub": "Built for public media, honest about quality, and clear about the limits — the same rules on every tool here.",
+   "feats": [
+    {
+     "h": "Largest stored size",
+     "p": "You get the biggest version Instagram keeps, far sharper than a screenshot."
+    },
+    {
+     "h": "Carousels handled",
+     "p": "Multi-photo posts list every slide with its own button, plus a ZIP for the whole set."
+    },
+    {
+     "h": "No cropping surprises",
+     "p": "The preview shows the exact frame before you save, so nothing gets cut off."
+    },
+    {
+     "h": "No account needed",
+     "p": "Public photos fetch without any Instagram login on this site."
+    }
+   ],
+   "supported": [
+    {
+     "codes": [
+      "instagram.com/p/…"
+     ],
+     "joiner": "",
+     "desc": "Photo, video, or carousel post. Extra tracking text after the link is ignored."
+    },
+    {
+     "codes": [
+      "instagram.com/reel/…"
+     ],
+     "joiner": "",
+     "desc": "A Reel. Save the MP4, the cover image, or the audio."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/name/…"
+     ],
+     "joiner": "",
+     "desc": "An active public Story. It disappears when Instagram removes it."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/highlights/…"
+     ],
+     "joiner": "",
+     "desc": "A pinned Highlight collection from a public account."
+    },
+    {
+     "codes": [
+      "instagram.com/name",
+      "name"
+     ],
+     "joiner": "or just",
+     "desc": "A public profile. The smart box reads the profile picture from the link or username."
+    },
+    {
+     "codes": [
+      "instagr.am/…",
+      "ig.me/…"
+     ],
+     "joiner": "and",
+     "desc": "Short links copied from the Instagram app work the same way."
+    }
+   ],
+   "limits": [
+    "Private accounts, close-friends Stories, and deleted posts cannot be fetched — by any public tool.",
+    "Quality stops at the best file Instagram stores. Nothing here upscales or invents a sharper copy.",
+    "Stories expire after 24 hours. When Instagram removes one, it is gone here too.",
+    "Instagram sometimes limits requests at busy times. A short wait and a retry usually clears it."
+   ],
+   "faqH2": "Questions about the Photo Downloader",
+   "faqSub": "Straight answers, including the limits. Still stuck? The fixes guide walks through the common failures step by step.",
+   "faqs": [
+    {
+     "q": "How do I save an Instagram photo at full size?",
+     "a": "Copy the post link, paste it here, and press Download Image. The file you get is the largest version Instagram stores, typically 1080 pixels on the long side."
+    },
+    {
+     "q": "Why is the downloaded photo not bigger?",
+     "a": "Instagram resizes every upload before storing it. The stored file is the ceiling for every downloader — the size labels here show the real dimensions so you can see exactly what exists."
+    },
+    {
+     "q": "Can I download all photos from a carousel?",
+     "a": "Yes. Each slide gets its own download button, and the ZIP button packs the full set into one file."
+    },
+    {
+     "q": "Does this work for profile pictures?",
+     "a": "Profile pictures have their own tool — paste the profile link or username into the DP downloader for the profile picture at the largest public size."
+    },
+    {
+     "q": "Are private account photos downloadable?",
+     "a": "No. Only photos from public accounts can be fetched. Private photos stay behind the account's privacy setting."
+    }
+   ]
+  },
+  "instagram-carousel-downloader": {
+   "title": "Instagram Carousel Downloader – All Slides ZIP | DL Genie",
+   "meta": "Download every slide of an Instagram carousel post — photos and videos — one by one or as one ZIP file. Paste the link and save free, no login.",
+   "h1": "Instagram Carousel Downloader",
+   "sub": "This Instagram carousel downloader saves every slide of a public carousel post. save every slide of a public carousel post, including mixed photo-and-video sets. Download slides one at a time, or pack the whole post into a single ZIP in your browser.",
+   "hint": "Paste a carousel post link. Every slide appears in order, ready to save individually or together.",
+   "navLabel": "Carousel Downloader",
+   "cardName": "Instagram Carousel Downloader",
+   "cardDesc": "Save every slide of a carousel post, one by one or packed into a single ZIP.",
+   "stepsH2": "How to use the Instagram carousel downloader",
+   "stepsSub": "Three steps, under a minute, on phone or computer. No account and no app install at any point.",
+   "steps": [
+    {
+     "h": "Copy the carousel link",
+     "p": "Open the public carousel post in Instagram and choose Copy link from the share menu."
+    },
+    {
+     "h": "See every slide",
+     "p": "All slides load in order — photos and videos alike — each with its own size label."
+    },
+    {
+     "h": "Save one or all",
+     "p": "Download single slides, or press Download All (ZIP) to get the complete set in one file."
+    }
+   ],
+   "featsH2": "What the Carousel Downloader gives you",
+   "featsSub": "Built for public media, honest about quality, and clear about the limits — the same rules on every tool here.",
+   "feats": [
+    {
+     "h": "Every slide, in order",
+     "p": "Slides keep their original sequence, so stories and tutorials stay intact."
+    },
+    {
+     "h": "One-click ZIP",
+     "p": "The full set packs into a ZIP right in your browser — nothing is uploaded anywhere."
+    },
+    {
+     "h": "Mixed media welcome",
+     "p": "Video slides save as MP4 with sound; photo slides save as full-size images."
+    },
+    {
+     "h": "Preview before saving",
+     "p": "Check each slide first and skip the ones you do not need."
+    }
+   ],
+   "supported": [
+    {
+     "codes": [
+      "instagram.com/p/…"
+     ],
+     "joiner": "",
+     "desc": "Photo, video, or carousel post. Extra tracking text after the link is ignored."
+    },
+    {
+     "codes": [
+      "instagram.com/reel/…"
+     ],
+     "joiner": "",
+     "desc": "A Reel. Save the MP4, the cover image, or the audio."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/name/…"
+     ],
+     "joiner": "",
+     "desc": "An active public Story. It disappears when Instagram removes it."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/highlights/…"
+     ],
+     "joiner": "",
+     "desc": "A pinned Highlight collection from a public account."
+    },
+    {
+     "codes": [
+      "instagram.com/name",
+      "name"
+     ],
+     "joiner": "or just",
+     "desc": "A public profile. The smart box reads the profile picture from the link or username."
+    },
+    {
+     "codes": [
+      "instagr.am/…",
+      "ig.me/…"
+     ],
+     "joiner": "and",
+     "desc": "Short links copied from the Instagram app work the same way."
+    }
+   ],
+   "limits": [
+    "Private accounts, close-friends Stories, and deleted posts cannot be fetched — by any public tool.",
+    "Quality stops at the best file Instagram stores. Nothing here upscales or invents a sharper copy.",
+    "Stories expire after 24 hours. When Instagram removes one, it is gone here too.",
+    "Instagram sometimes limits requests at busy times. A short wait and a retry usually clears it."
+   ],
+   "faqH2": "Questions about the Carousel Downloader",
+   "faqSub": "Straight answers, including the limits. Still stuck? The fixes guide walks through the common failures step by step.",
+   "faqs": [
+    {
+     "q": "How do I download all photos from a carousel?",
+     "a": "Paste the post link, wait for the slides to load, then press Download All (ZIP). Every slide arrives in one file, in the original order."
+    },
+    {
+     "q": "Do video slides keep their sound?",
+     "a": "Yes. Video slides download as MP4 files with their audio included, exactly as stored."
+    },
+    {
+     "q": "Can I download just one slide?",
+     "a": "Yes. Every slide has its own download button, so you can save a single photo or clip and skip the rest."
+    },
+    {
+     "q": "How many slides can a carousel have?",
+     "a": "Instagram allows up to 20 slides per carousel post. All of them are listed and downloadable here."
+    },
+    {
+     "q": "Why did a slide fail to load?",
+     "a": "The post may have been edited or deleted, or Instagram may be limiting requests. Wait a minute and fetch the link again — the fixes guide walks through the common causes."
+    }
+   ]
+  },
+  "instagram-post-downloader": {
+   "title": "Instagram Post Downloader – Photos & Videos | DL Genie",
+   "meta": "Download any Instagram post from one link: photos at full size, videos as MP4, carousels slide by slide or as ZIP. Free, fast, no login required.",
+   "h1": "Instagram Post Downloader",
+   "sub": "This Instagram post downloader handles any public post from a single link. one box for every kind of public post. Paste a post link and the fetch sorts out what is inside — a single photo, a video with sound, or a carousel with every slide — then shows a preview with real sizes before you save.",
+   "hint": "Works with /p/ post links of every kind from public accounts. Paste a link and the preview shows exactly what the post holds.",
+   "navLabel": "Post Downloader",
+   "cardName": "Instagram Post Downloader",
+   "cardDesc": "Download any public post: photo, video, or carousel, from a single link.",
+   "stepsH2": "How to use the Instagram post downloader",
+   "stepsSub": "Three steps, under a minute, on phone or computer. No account and no app install at any point.",
+   "steps": [
+    {
+     "h": "Copy the post link",
+     "p": "Open the public post in Instagram, tap the share arrow or the three-dot menu, and choose Copy link."
+    },
+    {
+     "h": "Paste and preview",
+     "p": "Drop the link into the box above. Photos, videos, and carousel slides appear with their real dimensions and sizes."
+    },
+    {
+     "h": "Save what you need",
+     "p": "Download the MP4, the full-size image, single slides, or the whole carousel as one ZIP."
+    }
+   ],
+   "featsH2": "What the Post Downloader gives you",
+   "featsSub": "Built for public media, honest about quality, and clear about the limits — the same rules on every tool here.",
+   "feats": [
+    {
+     "h": "Every post type, one link",
+     "p": "Photo, video, and carousel posts all resolve from the same box. No need to guess which tool fits first."
+    },
+    {
+     "h": "Carousels slide by slide",
+     "p": "Mixed photo-and-video carousels keep their order. Save individual slides or pack the set into a ZIP."
+    },
+    {
+     "h": "Full-size images",
+     "p": "Photos save at the largest size Instagram stores — a real file, not a screenshot with cropped edges."
+    },
+    {
+     "h": "No login, ever",
+     "p": "Your Instagram password is never asked for. Public posts need no account at all."
+    }
+   ],
+   "supported": [
+    {
+     "codes": [
+      "instagram.com/p/…"
+     ],
+     "joiner": "",
+     "desc": "Photo, video, or carousel post. Extra tracking text after the link is ignored."
+    },
+    {
+     "codes": [
+      "instagram.com/reel/…"
+     ],
+     "joiner": "",
+     "desc": "A Reel. Save the MP4, the cover image, or the audio."
+    },
+    {
+     "codes": [
+      "instagram.com/tv/…"
+     ],
+     "joiner": "",
+     "desc": "A long video from the IGTV era. Downloads like any other public video."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/name/…"
+     ],
+     "joiner": "",
+     "desc": "An active public Story. It disappears when Instagram removes it."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/highlights/…"
+     ],
+     "joiner": "",
+     "desc": "A pinned Highlight collection from a public account."
+    },
+    {
+     "codes": [
+      "instagram.com/name",
+      "name"
+     ],
+     "joiner": "or just",
+     "desc": "A public profile. The smart box reads the profile picture from the link or username."
+    },
+    {
+     "codes": [
+      "instagr.am/…",
+      "ig.me/…"
+     ],
+     "joiner": "and",
+     "desc": "Short links copied from the Instagram app work the same way."
+    }
+   ],
+   "limits": [
+    "Private accounts, close-friends Stories, and deleted posts cannot be fetched — by any public tool.",
+    "Quality stops at the best file Instagram stores. Nothing here upscales or invents a sharper copy.",
+    "Stories expire after 24 hours. When Instagram removes one, it is gone here too.",
+    "Instagram sometimes limits requests at busy times. A short wait and a retry usually clears it.",
+    "A post with mixed slides keeps Instagram's stored size per slide. The preview labels each file so nothing surprises you after the download."
+   ],
+   "faqH2": "Questions about the Post Downloader",
+   "faqSub": "Straight answers, including the limits. Still stuck? The fixes guide walks through the common failures step by step.",
+   "faqs": [
+    {
+     "q": "What kinds of posts can I download?",
+     "a": "Any public post: single photos, videos, and carousels with up to 20 slides. The preview shows what the post holds before you save anything."
+    },
+    {
+     "q": "How do I download an Instagram post?",
+     "a": "Copy the link from Instagram (Share → Copy link), paste it into the box above, wait for the preview, then download the MP4, image, slides, or ZIP."
+    },
+    {
+     "q": "Do carousel posts keep every slide?",
+     "a": "Yes. Every slide is listed in order, including videos mixed between photos. Save slides one by one or take the whole set as a ZIP."
+    },
+    {
+     "q": "What quality will I get?",
+     "a": "The best file Instagram stored for each item, labeled with its real resolution and size. Instagram compresses uploads, so no tool can return the creator's original camera file."
+    },
+    {
+     "q": "Can I download posts from private accounts?",
+     "a": "No. Private accounts and login-only media cannot be fetched by any public tool. If a site promises private downloads, it is after your password — never type it there."
+    },
+    {
+     "q": "Is the post downloader free?",
+     "a": "Yes. Every download is free, with no account and no watermark added to your files."
+    }
+   ]
+  },
+  "instagram-story-downloader": {
+   "title": "Instagram Story Downloader – Save Stories Free | DL Genie",
+   "meta": "Save Instagram Stories before they expire. Paste a public Story link, preview the photo or video, and download it free in seconds — no login.",
+   "h1": "Instagram Story Downloader",
+   "sub": "This Instagram Story downloader saves public Stories before they expire. save public Stories while they are still online. Paste a Story link to preview the photo or video and download it before the 24-hour window closes.",
+   "hint": "Stories live for 24 hours. Paste an active public Story link — expired or private Stories cannot be fetched.",
+   "navLabel": "Story Downloader",
+   "cardName": "Instagram Story Downloader",
+   "cardDesc": "Save public Stories while they are still online, before the 24 hours run out.",
+   "stepsH2": "How to use the Instagram story downloader",
+   "stepsSub": "Three steps, under a minute, on phone or computer. No account and no app install at any point.",
+   "steps": [
+    {
+     "h": "Copy the Story link",
+     "p": "Open the public Story in Instagram, tap the share or menu button, and copy its link."
+    },
+    {
+     "h": "Paste it quickly",
+     "p": "Stories expire fast. Paste the link here and the preview loads if the Story is still online."
+    },
+    {
+     "h": "Save the file",
+     "p": "Download the photo or MP4. Video Stories keep their sound."
+    }
+   ],
+   "featsH2": "What the Story Downloader gives you",
+   "featsSub": "Built for public media, honest about quality, and clear about the limits — the same rules on every tool here.",
+   "feats": [
+    {
+     "h": "Beat the 24-hour clock",
+     "p": "Fetch active Stories before Instagram removes them for good."
+    },
+    {
+     "h": "Photo and video Stories",
+     "p": "Both formats save at the quality Instagram stores, with sound on videos."
+    },
+    {
+     "h": "Preview first",
+     "p": "Watch or view the Story in the result card before deciding to save it."
+    },
+    {
+     "h": "Public accounts only",
+     "p": "Close-friends and private Stories are never accessible — the privacy line holds."
+    }
+   ],
+   "supported": [
+    {
+     "codes": [
+      "instagram.com/p/…"
+     ],
+     "joiner": "",
+     "desc": "Photo, video, or carousel post. Extra tracking text after the link is ignored."
+    },
+    {
+     "codes": [
+      "instagram.com/reel/…"
+     ],
+     "joiner": "",
+     "desc": "A Reel. Save the MP4, the cover image, or the audio."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/name/…"
+     ],
+     "joiner": "",
+     "desc": "An active public Story. It disappears when Instagram removes it."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/highlights/…"
+     ],
+     "joiner": "",
+     "desc": "A pinned Highlight collection from a public account."
+    },
+    {
+     "codes": [
+      "instagram.com/name",
+      "name"
+     ],
+     "joiner": "or just",
+     "desc": "A public profile. The smart box reads the profile picture from the link or username."
+    },
+    {
+     "codes": [
+      "instagr.am/…",
+      "ig.me/…"
+     ],
+     "joiner": "and",
+     "desc": "Short links copied from the Instagram app work the same way."
+    }
+   ],
+   "limits": [
+    "Private accounts, close-friends Stories, and deleted posts cannot be fetched — by any public tool.",
+    "Quality stops at the best file Instagram stores. Nothing here upscales or invents a sharper copy.",
+    "Stories expire after 24 hours. When Instagram removes one, it is gone here too.",
+    "Instagram sometimes limits requests at busy times. A short wait and a retry usually clears it."
+   ],
+   "faqH2": "Questions about the Story Downloader",
+   "faqSub": "Straight answers, including the limits. Still stuck? The fixes guide walks through the common failures step by step.",
+   "faqs": [
+    {
+     "q": "How long do I have to save a Story?",
+     "a": "Stories stay online for 24 hours unless the account saves them as a Highlight. After that window, the file is gone from Instagram and cannot be fetched."
+    },
+    {
+     "q": "Can I download a Story from a private account?",
+     "a": "No. Private and close-friends Stories are visible only to approved followers, and no public tool can reach them."
+    },
+    {
+     "q": "Why did my Story link fail?",
+     "a": "The Story most likely expired, the account is private, or Instagram limited the request. The fixes guide walks through each cause and what to try next."
+    },
+    {
+     "q": "Do video Stories keep their audio?",
+     "a": "Yes. Video Stories download as MP4 with the original sound included."
+    },
+    {
+     "q": "Can I watch a Story without downloading it?",
+     "a": "Yes — the Story Viewer plays public Stories and Highlights in the browser, with a save button ready if you want the file."
+    }
+   ]
+  },
+  "instagram-highlight-downloader": {
+   "title": "Instagram Highlight Downloader – Save Highlights | DL Genie",
+   "meta": "Download Instagram Highlights from public profiles: photos and videos saved in original quality. Paste a Highlight link and save free, no login.",
+   "h1": "Instagram Highlight Downloader",
+   "sub": "This Instagram Highlight downloader saves photos and videos from public Highlights. save the photos and videos pinned in a public Highlight collection. Paste a Highlight link to load its items and download the ones you want to keep.",
+   "hint": "Paste a Highlight link from a public profile. Items load in order, ready to preview and save.",
+   "navLabel": "Highlight Downloader",
+   "cardName": "Instagram Highlight Downloader",
+   "cardDesc": "Save the photos and videos pinned in a public Highlight collection.",
+   "stepsH2": "How to use the Instagram highlight downloader",
+   "stepsSub": "Three steps, under a minute, on phone or computer. No account and no app install at any point.",
+   "steps": [
+    {
+     "h": "Copy the Highlight link",
+     "p": "Open the public profile, tap the Highlight, and copy its link from the share menu."
+    },
+    {
+     "h": "Load the items",
+     "p": "Paste the link here. The Highlight's photos and videos appear in sequence."
+    },
+    {
+     "h": "Save what you need",
+     "p": "Download items one by one, or take the whole set as a ZIP."
+    }
+   ],
+   "featsH2": "What the Highlight Downloader gives you",
+   "featsSub": "Built for public media, honest about quality, and clear about the limits — the same rules on every tool here.",
+   "feats": [
+    {
+     "h": "Pinned Stories, saved",
+     "p": "Highlights keep Stories alive past 24 hours — this tool saves them to your device."
+    },
+    {
+     "h": "Whole collections",
+     "p": "Every item in the Highlight loads together, in the order the creator pinned them."
+    },
+    {
+     "h": "ZIP for the set",
+     "p": "Pack the full collection into one file instead of tapping through item by item."
+    },
+    {
+     "h": "Watch before saving",
+     "p": "Preview each item in the result card and keep only what matters."
+    }
+   ],
+   "supported": [
+    {
+     "codes": [
+      "instagram.com/p/…"
+     ],
+     "joiner": "",
+     "desc": "Photo, video, or carousel post. Extra tracking text after the link is ignored."
+    },
+    {
+     "codes": [
+      "instagram.com/reel/…"
+     ],
+     "joiner": "",
+     "desc": "A Reel. Save the MP4, the cover image, or the audio."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/name/…"
+     ],
+     "joiner": "",
+     "desc": "An active public Story. It disappears when Instagram removes it."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/highlights/…"
+     ],
+     "joiner": "",
+     "desc": "A pinned Highlight collection from a public account."
+    },
+    {
+     "codes": [
+      "instagram.com/name",
+      "name"
+     ],
+     "joiner": "or just",
+     "desc": "A public profile. The smart box reads the profile picture from the link or username."
+    },
+    {
+     "codes": [
+      "instagr.am/…",
+      "ig.me/…"
+     ],
+     "joiner": "and",
+     "desc": "Short links copied from the Instagram app work the same way."
+    }
+   ],
+   "limits": [
+    "Private accounts, close-friends Stories, and deleted posts cannot be fetched — by any public tool.",
+    "Quality stops at the best file Instagram stores. Nothing here upscales or invents a sharper copy.",
+    "Stories expire after 24 hours. When Instagram removes one, it is gone here too.",
+    "Instagram sometimes limits requests at busy times. A short wait and a retry usually clears it."
+   ],
+   "faqH2": "Questions about the Highlight Downloader",
+   "faqSub": "Straight answers, including the limits. Still stuck? The fixes guide walks through the common failures step by step.",
+   "faqs": [
+    {
+     "q": "What is an Instagram Highlight?",
+     "a": "A Highlight is a collection of Stories a creator pins to their profile so they stay visible after the usual 24 hours. Highlights remain until the account removes them."
+    },
+    {
+     "q": "How do I get a Highlight link?",
+     "a": "Open the public profile, tap the Highlight circle, then use the share or menu button to copy the link. The link contains /stories/highlights/."
+    },
+    {
+     "q": "Can I download Highlights from private accounts?",
+     "a": "No. Highlights follow the account's privacy — private accounts keep their Highlights private too."
+    },
+    {
+     "q": "Do Highlight videos keep their sound?",
+     "a": "Yes. Video items download as MP4 with audio, at the quality Instagram stores."
+    },
+    {
+     "q": "A Highlight item failed to load. Why?",
+     "a": "The item may have been removed from the Highlight, or Instagram limited the request. Fetch the link again after a short wait."
+    }
+   ]
+  },
+  "instagram-story-viewer": {
+   "title": "Instagram Story Viewer – Watch Without Login | DL Genie",
+   "meta": "Watch Instagram Stories anonymously in your browser — no login, no account. View public Stories and Highlights, then save the ones you need, free.",
+   "h1": "Instagram Story Viewer",
+   "sub": "This Instagram Story viewer lets you watch public Stories in your browser. watch public Stories and Highlights right in the browser — no Instagram login, no app. Step through the items with Previous and Next, then save any file you want to keep.",
+   "hint": "Paste a public Story or Highlight link. The viewer loads the items so you can watch before downloading.",
+   "navLabel": "Story Viewer",
+   "cardName": "Instagram Story Viewer",
+   "cardDesc": "Watch public Stories and Highlights in the browser, then save the ones you need.",
+   "stepsH2": "How to use the Instagram story viewer",
+   "stepsSub": "Three steps, under a minute, on phone or computer. No account and no app install at any point.",
+   "steps": [
+    {
+     "h": "Copy a Story or Highlight link",
+     "p": "Open the public Story or Highlight in Instagram and copy its link."
+    },
+    {
+     "h": "Watch in the viewer",
+     "p": "Items play in the result card. Use Previous and Next to move through the set."
+    },
+    {
+     "h": "Save the keepers",
+     "p": "Download the current item, or take the whole set as a ZIP."
+    }
+   ],
+   "featsH2": "What the Story Viewer gives you",
+   "featsSub": "Built for public media, honest about quality, and clear about the limits — the same rules on every tool here.",
+   "feats": [
+    {
+     "h": "Watch without an account",
+     "p": "Public Stories play here with no Instagram login and no app install."
+    },
+    {
+     "h": "Plays like the app",
+     "p": "Segmented progress bars, auto-advance, tap and swipe navigation, and press-and-hold pause — multi-item Stories and Highlights play in order."
+    },
+    {
+     "h": "Save while watching",
+     "p": "Every item can be downloaded the moment you decide to keep it."
+    },
+    {
+     "h": "Private stays private",
+     "p": "Only public Stories appear. Private and close-friends content is never reachable."
+    }
+   ],
+   "supported": [
+    {
+     "codes": [
+      "instagram.com/p/…"
+     ],
+     "joiner": "",
+     "desc": "Photo, video, or carousel post. Extra tracking text after the link is ignored."
+    },
+    {
+     "codes": [
+      "instagram.com/reel/…"
+     ],
+     "joiner": "",
+     "desc": "A Reel. Save the MP4, the cover image, or the audio."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/name/…"
+     ],
+     "joiner": "",
+     "desc": "An active public Story. It disappears when Instagram removes it."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/highlights/…"
+     ],
+     "joiner": "",
+     "desc": "A pinned Highlight collection from a public account."
+    },
+    {
+     "codes": [
+      "instagram.com/name",
+      "name"
+     ],
+     "joiner": "or just",
+     "desc": "A public profile. The smart box reads the profile picture from the link or username."
+    },
+    {
+     "codes": [
+      "instagr.am/…",
+      "ig.me/…"
+     ],
+     "joiner": "and",
+     "desc": "Short links copied from the Instagram app work the same way."
+    }
+   ],
+   "limits": [
+    "Private accounts, close-friends Stories, and deleted posts cannot be fetched — by any public tool.",
+    "Quality stops at the best file Instagram stores. Nothing here upscales or invents a sharper copy.",
+    "Stories expire after 24 hours. When Instagram removes one, it is gone here too.",
+    "Instagram sometimes limits requests at busy times. A short wait and a retry usually clears it."
+   ],
+   "faqH2": "Questions about the Story Viewer",
+   "faqSub": "Straight answers, including the limits. Still stuck? The fixes guide walks through the common failures step by step.",
+   "faqs": [
+    {
+     "q": "Can I view Stories without an Instagram account?",
+     "a": "Yes, for public accounts. Paste the Story link and the viewer plays it here — no sign-up and no Instagram login involved."
+    },
+    {
+     "q": "Does the account owner see that I watched?",
+     "a": "Watching through a public link here does not use your Instagram account, so your name is not added to their viewer list. The guide on viewing Stories without an account explains the details honestly."
+    },
+    {
+     "q": "Can I view private Stories here?",
+     "a": "No. Private and close-friends Stories require the owner's approval inside Instagram, and no public tool can bypass that."
+    },
+    {
+     "q": "Why did a Story stop loading?",
+     "a": "Stories expire after 24 hours. If the window closed, the Story is gone everywhere, including here. Highlights last until the account removes them."
+    },
+    {
+     "q": "Can I download from the viewer?",
+     "a": "Yes. Download Current saves the item on screen, and Download All (ZIP) packs the full set."
+    }
+   ]
+  },
+  "instagram-highlights-viewer": {
+   "title": "Instagram Highlights Viewer – Watch & Save | DL Genie",
+   "meta": "Watch Instagram Highlights online without logging in and download the photos and videos you need. Free viewer for public Highlights — paste a link.",
+   "h1": "Instagram Highlights Viewer",
+   "sub": "This Instagram Highlights viewer lets you watch public Highlights in your browser. open a public Highlight collection and watch it in the browser, slide by slide, then save the photos and videos worth keeping. Highlights stay pinned on profiles, so a public collection is viewable any time — no Instagram account needed.",
+   "hint": "Paste a Highlight link, or a public username to reach that account's Highlights. The viewer opens with the first item ready to play.",
+   "navLabel": "Highlights Viewer",
+   "cardName": "Instagram Highlights Viewer",
+   "cardDesc": "Watch public Highlights in the browser, then save the items you need.",
+   "stepsH2": "How to use the Instagram highlights viewer",
+   "stepsSub": "Three steps, under a minute, on phone or computer. No account and no app install at any point.",
+   "steps": [
+    {
+     "h": "Copy the Highlight link",
+     "p": "On a public profile, open the Highlight, tap the share arrow, and choose Copy link. A username works too."
+    },
+    {
+     "h": "Paste and watch",
+     "p": "Drop the link into the box above. The collection opens in the viewer with next and previous controls."
+    },
+    {
+     "h": "Save the keepers",
+     "p": "Download any photo or video from the collection while you watch, at the size Instagram stores."
+    }
+   ],
+   "featsH2": "What the Highlights Viewer gives you",
+   "featsSub": "Built for public media, honest about quality, and clear about the limits — the same rules on every tool here.",
+   "feats": [
+    {
+     "h": "Plays like the app",
+     "p": "Segmented progress bars, auto-advance, tap and swipe navigation, and press-and-hold pause. Save only the items you actually need."
+    },
+    {
+     "h": "Pinned collections, any time",
+     "p": "Highlights do not expire after 24 hours like Stories. A public collection stays viewable until the account removes it."
+    },
+    {
+     "h": "Save while viewing",
+     "p": "Every item carries its own download button, with the real resolution and size shown first."
+    },
+    {
+     "h": "No login, ever",
+     "p": "Your Instagram password is never asked for. Public Highlights need no account at all."
+    }
+   ],
+   "supported": [
+    {
+     "codes": [
+      "instagram.com/p/…"
+     ],
+     "joiner": "",
+     "desc": "Photo, video, or carousel post. Extra tracking text after the link is ignored."
+    },
+    {
+     "codes": [
+      "instagram.com/reel/…"
+     ],
+     "joiner": "",
+     "desc": "A Reel. Save the MP4, the cover image, or the audio."
+    },
+    {
+     "codes": [
+      "instagram.com/tv/…"
+     ],
+     "joiner": "",
+     "desc": "A long video from the IGTV era. Downloads like any other public video."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/name/…"
+     ],
+     "joiner": "",
+     "desc": "An active public Story. It disappears when Instagram removes it."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/highlights/…"
+     ],
+     "joiner": "",
+     "desc": "A pinned Highlight collection from a public account."
+    },
+    {
+     "codes": [
+      "instagram.com/name",
+      "name"
+     ],
+     "joiner": "or just",
+     "desc": "A public profile. The smart box reads the profile picture from the link or username."
+    },
+    {
+     "codes": [
+      "instagr.am/…",
+      "ig.me/…"
+     ],
+     "joiner": "and",
+     "desc": "Short links copied from the Instagram app work the same way."
+    }
+   ],
+   "limits": [
+    "Private accounts, close-friends Stories, and deleted posts cannot be fetched — by any public tool.",
+    "Quality stops at the best file Instagram stores. Nothing here upscales or invents a sharper copy.",
+    "Stories expire after 24 hours. When Instagram removes one, it is gone here too.",
+    "Instagram sometimes limits requests at busy times. A short wait and a retry usually clears it.",
+    "The viewer reaches public Highlights only. Collections on private accounts stay private, and a Highlight the owner deletes disappears everywhere at once."
+   ],
+   "faqH2": "Questions about the Highlights Viewer",
+   "faqSub": "Straight answers, including the limits. Still stuck? The fixes guide walks through the common failures step by step.",
+   "faqs": [
+    {
+     "q": "How do I view Instagram Highlights without an account?",
+     "a": "Paste a public Highlight link (or the account's username) into the box above. The collection opens in the viewer — no sign-up and no Instagram login involved."
+    },
+    {
+     "q": "What is the difference between Stories and Highlights?",
+     "a": "Stories vanish after 24 hours. Highlights are Stories the account pinned to its profile, so they stay viewable until removed. Both save the same way here."
+    },
+    {
+     "q": "Can I download from a Highlight while watching?",
+     "a": "Yes. Each photo and video in the viewer has a download button showing its real size first. Save one item or work through the collection."
+    },
+    {
+     "q": "Can I view Highlights from private accounts?",
+     "a": "No. Private accounts keep their Highlights private, and no public tool can reach them. If a site promises private access, it is after your password — never type it there."
+    },
+    {
+     "q": "Does viewing a Highlight notify the account?",
+     "a": "The viewer reads public media the same way a logged-out browser visit does; no account of yours is involved. Instagram's own viewer lists belong to logged-in viewing inside the app."
+    },
+    {
+     "q": "Is the Highlights viewer free?",
+     "a": "Yes. Viewing and saving are free, with no account and no watermark added to your files."
+    }
+   ]
+  },
+  "instagram-profile-downloader": {
+   "title": "Instagram Profile Downloader – DP & Posts | DL Genie",
+   "meta": "Download Instagram profile pictures and browse recent public posts to save their photos and videos. Paste a profile link or username — free, no login.",
+   "h1": "Instagram Profile Downloader",
+   "sub": "This Instagram profile downloader looks up public profiles from a link or username. start from a public profile: save the profile picture at the largest public size, browse the latest public posts, and download any post's media in one tap.",
+   "hint": "Paste a profile link or type a username. The profile picture and latest public posts load first; tap any post to download its media.",
+   "navLabel": "Profile Downloader",
+   "cardName": "Instagram Profile Downloader",
+   "cardDesc": "Get the profile picture of a public account and jump to tools for its posts.",
+   "stepsH2": "How to use the Instagram profile downloader",
+   "stepsSub": "Three steps, under a minute, on phone or computer. No account and no app install at any point.",
+   "steps": [
+    {
+     "h": "Enter the profile",
+     "p": "Paste the profile link or type the username — the @ sign is optional."
+    },
+    {
+     "h": "Save the profile picture",
+     "p": "The full-size avatar appears with its real dimensions, ready to download."
+    },
+    {
+     "h": "Grab posts and Reels",
+     "p": "Copy any post or Reel link from the profile and fetch it with the matching tool below."
+    }
+   ],
+   "featsH2": "What the Profile Downloader gives you",
+   "featsSub": "Built for public media, honest about quality, and clear about the limits — the same rules on every tool here.",
+   "feats": [
+    {
+     "h": "One starting point",
+     "p": "Profile picture first, then clear paths to every other kind of media on the account."
+    },
+    {
+     "h": "Full-size avatar",
+     "p": "The DP saves at the largest size Instagram stores, with honest dimension labels."
+    },
+    {
+     "h": "Username-friendly",
+     "p": "Type a name instead of hunting for links — handy for quick lookups."
+    },
+    {
+     "h": "Public accounts only",
+     "p": "Private profiles stay private. Only what Instagram shows publicly can load."
+    }
+   ],
+   "supported": [
+    {
+     "codes": [
+      "instagram.com/p/…"
+     ],
+     "joiner": "",
+     "desc": "Photo, video, or carousel post. Extra tracking text after the link is ignored."
+    },
+    {
+     "codes": [
+      "instagram.com/reel/…"
+     ],
+     "joiner": "",
+     "desc": "A Reel. Save the MP4, the cover image, or the audio."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/name/…"
+     ],
+     "joiner": "",
+     "desc": "An active public Story. It disappears when Instagram removes it."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/highlights/…"
+     ],
+     "joiner": "",
+     "desc": "A pinned Highlight collection from a public account."
+    },
+    {
+     "codes": [
+      "instagram.com/name",
+      "name"
+     ],
+     "joiner": "or just",
+     "desc": "A public profile. The smart box reads the profile picture from the link or username."
+    },
+    {
+     "codes": [
+      "instagr.am/…",
+      "ig.me/…"
+     ],
+     "joiner": "and",
+     "desc": "Short links copied from the Instagram app work the same way."
+    }
+   ],
+   "limits": [
+    "Private accounts, close-friends Stories, and deleted posts cannot be fetched — by any public tool.",
+    "Quality stops at the best file Instagram stores. Nothing here upscales or invents a sharper copy.",
+    "Stories expire after 24 hours. When Instagram removes one, it is gone here too.",
+    "Instagram sometimes limits requests at busy times. A short wait and a retry usually clears it."
+   ],
+   "faqH2": "Questions about the Profile Downloader",
+   "faqSub": "Straight answers, including the limits. Still stuck? The fixes guide walks through the common failures step by step.",
+   "faqs": [
+    {
+     "q": "What can I download from a profile link?",
+     "a": "The profile picture downloads directly, and the latest public posts appear in a grid — tap any post to fetch its photo, video, or carousel at full quality, caption included."
+    },
+    {
+     "q": "Why do posts need their own links?",
+     "a": "Tapping a post in the grid fetches it by its own post link under the hood. That guarantees you get the exact item you picked, at full quality, with its caption and every carousel slide."
+    },
+    {
+     "q": "How many posts does the grid show?",
+     "a": "The latest public posts Instagram shares with public tools — up to 12. When Instagram offers more, a Load more button appears. Private accounts show only the profile picture."
+    },
+    {
+     "q": "Can I download a whole profile at once?",
+     "a": "Bulk profile archiving is not offered. The batch downloader handles up to 10 post links at a time, which covers most real needs without abusing Instagram's limits."
+    },
+    {
+     "q": "Does the profile tool work for private accounts?",
+     "a": "No. Private accounts show only limited public information, and their media cannot be fetched."
+    },
+    {
+     "q": "Is a username enough, or do I need the link?",
+     "a": "Either works. Type the username on its own, or paste the full profile link — the smart box understands both."
+    }
+   ]
+  },
+  "instagram-dp-downloader": {
+   "title": "Instagram DP Downloader – Profile Picture in HD | DL Genie",
+   "meta": "Download Instagram DP (profile picture) in HD at the largest public size. Paste a profile link or username and save the DP free — real dimensions shown.",
+   "h1": "Instagram DP Downloader",
+   "sub": "This Instagram DP downloader saves profile pictures at the largest public size. see and save the profile picture of any public Instagram account at the largest size Instagram serves publicly. Paste a profile link or simply type the username — the picture loads with its real dimensions.",
+   "hint": "Paste a profile link like instagram.com/name, or type a username on its own. Public accounts only.",
+   "navLabel": "DP Downloader",
+   "cardName": "Instagram DP Downloader",
+   "cardDesc": "See and save the profile picture of any public Instagram account, with real dimensions shown.",
+   "stepsH2": "How to use the Instagram dp downloader",
+   "stepsSub": "Three steps, under a minute, on phone or computer. No account and no app install at any point.",
+   "steps": [
+    {
+     "h": "Enter a profile or username",
+     "p": "Paste the profile link, or type the username — with or without the @ sign."
+    },
+    {
+     "h": "See the picture",
+     "p": "The profile photo appears with its real dimensions. When Instagram serves a larger version publicly, you get the larger version."
+    },
+    {
+     "h": "Save the image",
+     "p": "Press Download Image to keep the DP on your device."
+    }
+   ],
+   "featsH2": "What the DP Downloader gives you",
+   "featsSub": "Built for public media, honest about quality, and clear about the limits — the same rules on every tool here.",
+   "feats": [
+    {
+     "h": "Bigger than the app shows",
+     "p": "The saved image is the largest version Instagram stores, not the tiny circle in the app."
+    },
+    {
+     "h": "Username is enough",
+     "p": "No link hunting — a plain username works, which makes quick lookups easy."
+    },
+    {
+     "h": "Preview before saving",
+     "p": "Check the picture and its real dimensions before saving it."
+    },
+    {
+     "h": "Public profiles only",
+     "p": "Private accounts keep their details private; only public profile pictures load."
+    }
+   ],
+   "supported": [
+    {
+     "codes": [
+      "instagram.com/p/…"
+     ],
+     "joiner": "",
+     "desc": "Photo, video, or carousel post. Extra tracking text after the link is ignored."
+    },
+    {
+     "codes": [
+      "instagram.com/reel/…"
+     ],
+     "joiner": "",
+     "desc": "A Reel. Save the MP4, the cover image, or the audio."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/name/…"
+     ],
+     "joiner": "",
+     "desc": "An active public Story. It disappears when Instagram removes it."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/highlights/…"
+     ],
+     "joiner": "",
+     "desc": "A pinned Highlight collection from a public account."
+    },
+    {
+     "codes": [
+      "instagram.com/name",
+      "name"
+     ],
+     "joiner": "or just",
+     "desc": "A public profile. The smart box reads the profile picture from the link or username."
+    },
+    {
+     "codes": [
+      "instagr.am/…",
+      "ig.me/…"
+     ],
+     "joiner": "and",
+     "desc": "Short links copied from the Instagram app work the same way."
+    }
+   ],
+   "limits": [
+    "Private accounts, close-friends Stories, and deleted posts cannot be fetched — by any public tool.",
+    "Quality stops at the best file Instagram stores. Nothing here upscales or invents a sharper copy.",
+    "Stories expire after 24 hours. When Instagram removes one, it is gone here too.",
+    "Instagram sometimes limits requests at busy times. A short wait and a retry usually clears it."
+   ],
+   "faqH2": "Questions about the DP Downloader",
+   "faqSub": "Straight answers, including the limits. Still stuck? The fixes guide walks through the common failures step by step.",
+   "faqs": [
+    {
+     "q": "How do I download an Instagram profile picture in HD?",
+     "a": "Paste the profile link or type the username above, then press Download Image. You get the largest version Instagram serves publicly for that avatar, and the label shows its real dimensions. Instagram sometimes serves only a small version to public tools — when that happens, the dimensions label says so plainly instead of claiming HD."
+    },
+    {
+     "q": "Can I get the DP of a private account?",
+     "a": "Profile pictures of private accounts are still shown publicly by Instagram in limited form, but the full-size file often is not available. If the fetch fails, the account's privacy is the reason."
+    },
+    {
+     "q": "Why is the picture not perfectly sharp?",
+     "a": "Instagram stores profile pictures at a fixed size. The download is that stored file — the dimensions label shows exactly what exists, with no fake enlargement."
+    },
+    {
+     "q": "Can I download the account's posts too?",
+     "a": "Yes. Copy any post or Reel link from the profile and use the matching tool — video, photo, or carousel. The profile tool gathers the entry points in one place."
+    },
+    {
+     "q": "Is the DP downloader free?",
+     "a": "Yes, completely free and without any login."
+    }
+   ]
+  },
+  "instagram-audio-downloader": {
+   "title": "Instagram Audio Downloader – Reels to MP3 Free | DL Genie",
+   "meta": "Download Instagram audio and convert Reels to MP3 free. Paste a Reel or video link and save just the soundtrack in seconds — no login, in-browser.",
+   "h1": "Instagram Audio Downloader",
+   "sub": "This Instagram audio downloader extracts the soundtrack from public Reels and videos. pull the soundtrack out of a public Reel or video and save the audio on its own. Paste the link, preview the clip, and extract the sound — the conversion happens in your browser.",
+   "hint": "Paste a Reel or video link with sound. The audio button appears on the result when the clip has an audio track.",
+   "navLabel": "Audio Downloader",
+   "cardName": "Instagram Audio Downloader",
+   "cardDesc": "Pull the soundtrack out of a Reel or video and save the audio on its own.",
+   "stepsH2": "How to use the Instagram audio downloader",
+   "stepsSub": "Three steps, under a minute, on phone or computer. No account and no app install at any point.",
+   "steps": [
+    {
+     "h": "Copy the Reel or video link",
+     "p": "Open the public clip in Instagram and choose Copy link from the share menu."
+    },
+    {
+     "h": "Preview the clip",
+     "p": "The video loads so you can confirm it is the right one before extracting."
+    },
+    {
+     "h": "Download the audio",
+     "p": "Press Download Audio. The soundtrack is extracted in your browser and saved as a WAV file."
+    }
+   ],
+   "featsH2": "What the Audio Downloader gives you",
+   "featsSub": "Built for public media, honest about quality, and clear about the limits — the same rules on every tool here.",
+   "feats": [
+    {
+     "h": "Soundtrack only",
+     "p": "Save the music or voice track without the picture — ideal for edits and ringtones."
+    },
+    {
+     "h": "Converted on your device",
+     "p": "Audio extraction runs in your browser. The video is never uploaded to a conversion server."
+    },
+    {
+     "h": "Honest format",
+     "p": "Audio saves as WAV, a lossless format every editor and phone accepts. No fake MP3 relabeling."
+    },
+    {
+     "h": "Full MP4 available too",
+     "p": "Changed your mind? The same result offers the complete video download."
+    }
+   ],
+   "supported": [
+    {
+     "codes": [
+      "instagram.com/p/…"
+     ],
+     "joiner": "",
+     "desc": "Photo, video, or carousel post. Extra tracking text after the link is ignored."
+    },
+    {
+     "codes": [
+      "instagram.com/reel/…"
+     ],
+     "joiner": "",
+     "desc": "A Reel. Save the MP4, the cover image, or the audio."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/name/…"
+     ],
+     "joiner": "",
+     "desc": "An active public Story. It disappears when Instagram removes it."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/highlights/…"
+     ],
+     "joiner": "",
+     "desc": "A pinned Highlight collection from a public account."
+    },
+    {
+     "codes": [
+      "instagram.com/name",
+      "name"
+     ],
+     "joiner": "or just",
+     "desc": "A public profile. The smart box reads the profile picture from the link or username."
+    },
+    {
+     "codes": [
+      "instagr.am/…",
+      "ig.me/…"
+     ],
+     "joiner": "and",
+     "desc": "Short links copied from the Instagram app work the same way."
+    }
+   ],
+   "limits": [
+    "Private accounts, close-friends Stories, and deleted posts cannot be fetched — by any public tool.",
+    "Quality stops at the best file Instagram stores. Nothing here upscales or invents a sharper copy.",
+    "Stories expire after 24 hours. When Instagram removes one, it is gone here too.",
+    "Instagram sometimes limits requests at busy times. A short wait and a retry usually clears it."
+   ],
+   "faqH2": "Questions about the Audio Downloader",
+   "faqSub": "Straight answers, including the limits. Still stuck? The fixes guide walks through the common failures step by step.",
+   "faqs": [
+    {
+     "q": "How do I save a Reel as MP3?",
+     "a": "Paste the Reel link, preview it, and press Download Audio. The soundtrack is extracted in your browser and saved as a WAV file, which keeps full quality and converts to MP3 in any audio editor if you need that exact format. The MP3 guide explains the details."
+    },
+    {
+     "q": "Why WAV instead of MP3?",
+     "a": "WAV is lossless and needs no upload to a converter. It plays everywhere and edits cleanly. Relabeling a file as MP3 without real encoding would be dishonest, so the format is stated plainly."
+    },
+    {
+     "q": "What if the clip has no sound?",
+     "a": "Silent clips have no audio track to extract. The tool says so plainly, and the MP4 download still works."
+    },
+    {
+     "q": "Can I use the audio in my own videos?",
+     "a": "Only if you own the rights or have permission. Music in Reels usually belongs to its artists and labels — saving a file does not transfer any license."
+    },
+    {
+     "q": "Does audio extraction work on long videos?",
+     "a": "Yes, any public video with a soundtrack works. Longer clips take a little more time to process in the browser."
+    }
+   ]
+  },
+  "instagram-thumbnail-downloader": {
+   "title": "Instagram Thumbnail Downloader – Reel Covers HD | DL Genie",
+   "meta": "Download Instagram thumbnails and Reel cover images in full size. Paste a video or Reel link, preview the cover, and save it free — no login needed.",
+   "h1": "Instagram Thumbnail Downloader",
+   "sub": "This Instagram thumbnail downloader saves video and Reel cover images at full size. save the cover image of a public video or Reel at full size. Paste the link, see the cover frame the creator chose, and download it for thumbnails, edits, or archives.",
+   "hint": "Paste a Reel or video link. The result shows the cover image with its own download button.",
+   "navLabel": "Thumbnail Downloader",
+   "cardName": "Instagram Thumbnail Downloader",
+   "cardDesc": "Save the cover image of a video or Reel at full size for thumbnails and edits.",
+   "stepsH2": "How to use the Instagram thumbnail downloader",
+   "stepsSub": "Three steps, under a minute, on phone or computer. No account and no app install at any point.",
+   "steps": [
+    {
+     "h": "Copy the video or Reel link",
+     "p": "Open the public clip in Instagram and choose Copy link from the share menu."
+    },
+    {
+     "h": "See the cover frame",
+     "p": "The preview shows the video with its cover image ready beside the download buttons."
+    },
+    {
+     "h": "Save the cover",
+     "p": "Press Download Cover to save the full-size image on its own."
+    }
+   ],
+   "featsH2": "What the Thumbnail Downloader gives you",
+   "featsSub": "Built for public media, honest about quality, and clear about the limits — the same rules on every tool here.",
+   "feats": [
+    {
+     "h": "Full-size cover",
+     "p": "The cover saves at the largest size Instagram stores, not a blurry preview crop."
+    },
+    {
+     "h": "Works for Reels and videos",
+     "p": "Vertical Reel covers and feed video covers both fetch the same way."
+    },
+    {
+     "h": "Check before saving",
+     "p": "The preview confirms you have the right clip before the cover downloads."
+    },
+    {
+     "h": "Video included if wanted",
+     "p": "The MP4 sits one button away when you need the clip as well."
+    }
+   ],
+   "supported": [
+    {
+     "codes": [
+      "instagram.com/p/…"
+     ],
+     "joiner": "",
+     "desc": "Photo, video, or carousel post. Extra tracking text after the link is ignored."
+    },
+    {
+     "codes": [
+      "instagram.com/reel/…"
+     ],
+     "joiner": "",
+     "desc": "A Reel. Save the MP4, the cover image, or the audio."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/name/…"
+     ],
+     "joiner": "",
+     "desc": "An active public Story. It disappears when Instagram removes it."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/highlights/…"
+     ],
+     "joiner": "",
+     "desc": "A pinned Highlight collection from a public account."
+    },
+    {
+     "codes": [
+      "instagram.com/name",
+      "name"
+     ],
+     "joiner": "or just",
+     "desc": "A public profile. The smart box reads the profile picture from the link or username."
+    },
+    {
+     "codes": [
+      "instagr.am/…",
+      "ig.me/…"
+     ],
+     "joiner": "and",
+     "desc": "Short links copied from the Instagram app work the same way."
+    }
+   ],
+   "limits": [
+    "Private accounts, close-friends Stories, and deleted posts cannot be fetched — by any public tool.",
+    "Quality stops at the best file Instagram stores. Nothing here upscales or invents a sharper copy.",
+    "Stories expire after 24 hours. When Instagram removes one, it is gone here too.",
+    "Instagram sometimes limits requests at busy times. A short wait and a retry usually clears it."
+   ],
+   "faqH2": "Questions about the Thumbnail Downloader",
+   "faqSub": "Straight answers, including the limits. Still stuck? The fixes guide walks through the common failures step by step.",
+   "faqs": [
+    {
+     "q": "What is an Instagram thumbnail or cover?",
+     "a": "It is the still image shown for a video or Reel in feeds and grids — either a frame from the clip or an image the creator uploaded as the cover."
+    },
+    {
+     "q": "How do I download a Reel cover image?",
+     "a": "Paste the Reel link above, wait for the preview, then press Download Cover. The full-size image saves to your device."
+    },
+    {
+     "q": "What size is the cover image?",
+     "a": "Reel covers are typically 1080 × 1920. The size label on the result shows the real dimensions of the stored cover."
+    },
+    {
+     "q": "Can I use the cover in my own post?",
+     "a": "Only with the creator's permission. The cover is part of their content — saving it for personal reference is different from republishing it."
+    },
+    {
+     "q": "Does the thumbnail tool work for photos?",
+     "a": "Photos are their own image already — use the photo downloader for full-size photo posts."
+    }
+   ]
+  },
+  "instagram-hd-video-downloader": {
+   "title": "Instagram HD Video Downloader – 1080p Quality | DL Genie",
+   "meta": "Download Instagram videos in HD 1080p with honest quality labels. See the real resolution and file size first, then save the best stored file free.",
+   "h1": "Instagram HD Video Downloader",
+   "sub": "This Instagram HD video downloader saves videos at the best quality Instagram stores. save public Instagram videos at the highest resolution Instagram actually stored. The preview reads the real dimensions and file size from the file itself — if Instagram kept 1080p, the label says 1080p, and nothing here pretends otherwise.",
+   "hint": "Works with Reel, video post, and long-video links from public accounts. Paste a link and the true resolution appears with the preview.",
+   "navLabel": "HD Video Downloader",
+   "cardName": "Instagram HD Video Downloader",
+   "cardDesc": "Get the highest stored resolution with honest labels — real dimensions, no fake 4K claims.",
+   "stepsH2": "How to use the Instagram hd video downloader",
+   "stepsSub": "Three steps, under a minute, on phone or computer. No account and no app install at any point.",
+   "steps": [
+    {
+     "h": "Copy the video link",
+     "p": "Open the public video or Reel in Instagram, tap the share arrow or the three-dot menu, and choose Copy link."
+    },
+    {
+     "h": "Paste and check the label",
+     "p": "Drop the link into the box above. The preview shows the stored resolution and file size, read from the file itself."
+    },
+    {
+     "h": "Save the HD MP4",
+     "p": "Press Download MP4. You get the sharpest copy Instagram holds for that post, with sound included."
+    }
+   ],
+   "featsH2": "What the HD Video Downloader gives you",
+   "featsSub": "Built for public media, honest about quality, and clear about the limits — the same rules on every tool here.",
+   "feats": [
+    {
+     "h": "Highest stored resolution",
+     "p": "The fetch asks Instagram for the best rendition it kept — commonly 1080×1920 for Reels shot and uploaded well."
+    },
+    {
+     "h": "Labels from the real file",
+     "p": "Resolution and size come from the video file's own header, not from cover metadata that often overstates dimensions."
+    },
+    {
+     "h": "No fake 4K",
+     "p": "Instagram rarely stores 4K for feed video. Sites advertising 4K downloads are relabeling 1080p files; the labels here stay truthful."
+    },
+    {
+     "h": "No login, ever",
+     "p": "Your Instagram password is never asked for. Public HD videos need no account at all."
+    }
+   ],
+   "supported": [
+    {
+     "codes": [
+      "instagram.com/p/…"
+     ],
+     "joiner": "",
+     "desc": "Photo, video, or carousel post. Extra tracking text after the link is ignored."
+    },
+    {
+     "codes": [
+      "instagram.com/reel/…"
+     ],
+     "joiner": "",
+     "desc": "A Reel. Save the MP4, the cover image, or the audio."
+    },
+    {
+     "codes": [
+      "instagram.com/tv/…"
+     ],
+     "joiner": "",
+     "desc": "A long video from the IGTV era. Downloads like any other public video."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/name/…"
+     ],
+     "joiner": "",
+     "desc": "An active public Story. It disappears when Instagram removes it."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/highlights/…"
+     ],
+     "joiner": "",
+     "desc": "A pinned Highlight collection from a public account."
+    },
+    {
+     "codes": [
+      "instagram.com/name",
+      "name"
+     ],
+     "joiner": "or just",
+     "desc": "A public profile. The smart box reads the profile picture from the link or username."
+    },
+    {
+     "codes": [
+      "instagr.am/…",
+      "ig.me/…"
+     ],
+     "joiner": "and",
+     "desc": "Short links copied from the Instagram app work the same way."
+    }
+   ],
+   "limits": [
+    "Private accounts, close-friends Stories, and deleted posts cannot be fetched — by any public tool.",
+    "Quality stops at the best file Instagram stores. Nothing here upscales or invents a sharper copy.",
+    "Stories expire after 24 hours. When Instagram removes one, it is gone here too.",
+    "Instagram sometimes limits requests at busy times. A short wait and a retry usually clears it.",
+    "HD depends on the upload. A video posted from a low-quality source stays soft no matter which tool fetches it — the label tells you before you download."
+   ],
+   "faqH2": "Questions about the HD Video Downloader",
+   "faqSub": "Straight answers, including the limits. Still stuck? The fixes guide walks through the common failures step by step.",
+   "faqs": [
+    {
+     "q": "What does HD mean for an Instagram video?",
+     "a": "HD means the highest resolution Instagram stored for that post — typically 1080×1920 for a well-shot Reel, 1080×1350 or 1080×1080 for feed video. The preview shows the exact stored size."
+    },
+    {
+     "q": "Can I download Instagram videos in 4K?",
+     "a": "Almost never, because Instagram almost never stores 4K for feed posts and Reels. A download labeled 4K elsewhere is a relabeled 1080p file. Here the label matches the real file."
+    },
+    {
+     "q": "Why does my download look softer than in the app?",
+     "a": "Instagram compresses every upload, and the app sometimes shows a sharper stream than the stored download file. The stored file is the ceiling for every downloader."
+    },
+    {
+     "q": "How do I get the sharpest possible download?",
+     "a": "Nothing extra to set: the fetch always takes the best stored rendition. Sharper results come from sharper uploads — well-lit originals uploaded on Wi-Fi with high-quality upload enabled."
+    },
+    {
+     "q": "Does HD cost anything or need an account?",
+     "a": "No. HD downloads are free, with no account and no watermark added to your file."
+    },
+    {
+     "q": "Can I download HD video from private accounts?",
+     "a": "No. Private accounts and login-only media cannot be fetched by any public tool. If a site promises private downloads, it is after your password — never type it there."
+    }
+   ]
+  },
+  "instagram-igtv-downloader": {
+   "title": "Instagram IGTV Downloader – Long Videos MP4 | DL Genie",
+   "meta": "Download IGTV and long Instagram videos as MP4 in the best stored quality. Old /tv/ links work too — paste the link and save free, no login.",
+   "h1": "Instagram IGTV Downloader",
+   "sub": "This Instagram IGTV downloader saves IGTV and long-form videos as MP4. iGTV merged into regular Instagram video, but the long uploads and old /tv/ links still live on profiles. Paste one here and save the full video as an MP4 at the best quality Instagram stores — preview first, no login.",
+   "hint": "Works with /tv/ links, long-video posts, and regular video links from public accounts. Paste a link and the preview appears automatically.",
+   "navLabel": "IGTV Downloader",
+   "cardName": "Instagram IGTV Downloader",
+   "cardDesc": "Save IGTV and long-form videos from old /tv/ links at full stored quality.",
+   "stepsH2": "How to use the Instagram igtv downloader",
+   "stepsSub": "Three steps, under a minute, on phone or computer. No account and no app install at any point.",
+   "steps": [
+    {
+     "h": "Copy the long-video link",
+     "p": "Open the public IGTV or long video in Instagram, tap the share arrow or the three-dot menu, and choose Copy link. Old /tv/ links copied from bookmarks work too."
+    },
+    {
+     "h": "Paste it here",
+     "p": "Drop the link into the box above. The preview loads on its own and shows the real resolution, file size, and duration details."
+    },
+    {
+     "h": "Save the MP4",
+     "p": "Press Download MP4. Long videos are larger files, so give the download a moment to finish on slower connections."
+    }
+   ],
+   "featsH2": "What the IGTV Downloader gives you",
+   "featsSub": "Built for public media, honest about quality, and clear about the limits — the same rules on every tool here.",
+   "feats": [
+    {
+     "h": "Old /tv/ links welcome",
+     "p": "Links from the IGTV era still resolve. The fetch reads the stored video file behind the link, whatever its age."
+    },
+    {
+     "h": "Full-length MP4 with sound",
+     "p": "The complete long video saves as one MP4 with its soundtrack, ready for any player or editor."
+    },
+    {
+     "h": "True quality labels",
+     "p": "The preview shows the actual resolution and file size before you commit to a large download."
+    },
+    {
+     "h": "No login, ever",
+     "p": "Your Instagram password is never asked for. Public long videos need no account at all."
+    }
+   ],
+   "supported": [
+    {
+     "codes": [
+      "instagram.com/p/…"
+     ],
+     "joiner": "",
+     "desc": "Photo, video, or carousel post. Extra tracking text after the link is ignored."
+    },
+    {
+     "codes": [
+      "instagram.com/reel/…"
+     ],
+     "joiner": "",
+     "desc": "A Reel. Save the MP4, the cover image, or the audio."
+    },
+    {
+     "codes": [
+      "instagram.com/tv/…"
+     ],
+     "joiner": "",
+     "desc": "A long video from the IGTV era. Downloads like any other public video."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/name/…"
+     ],
+     "joiner": "",
+     "desc": "An active public Story. It disappears when Instagram removes it."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/highlights/…"
+     ],
+     "joiner": "",
+     "desc": "A pinned Highlight collection from a public account."
+    },
+    {
+     "codes": [
+      "instagram.com/name",
+      "name"
+     ],
+     "joiner": "or just",
+     "desc": "A public profile. The smart box reads the profile picture from the link or username."
+    },
+    {
+     "codes": [
+      "instagr.am/…",
+      "ig.me/…"
+     ],
+     "joiner": "and",
+     "desc": "Short links copied from the Instagram app work the same way."
+    }
+   ],
+   "limits": [
+    "Private accounts, close-friends Stories, and deleted posts cannot be fetched — by any public tool.",
+    "Quality stops at the best file Instagram stores. Nothing here upscales or invents a sharper copy.",
+    "Stories expire after 24 hours. When Instagram removes one, it is gone here too.",
+    "Instagram sometimes limits requests at busy times. A short wait and a retry usually clears it.",
+    "Very long videos make large files. The preview shows the size first so you can decide before downloading on mobile data."
+   ],
+   "faqH2": "Questions about the IGTV Downloader",
+   "faqSub": "Straight answers, including the limits. Still stuck? The fixes guide walks through the common failures step by step.",
+   "faqs": [
+    {
+     "q": "Does IGTV still exist on Instagram?",
+     "a": "Not as a separate app or tab. Instagram folded IGTV into regular video in 2022, but long uploads stayed on profiles and old /tv/ links still open them. Those links download here like any other public video."
+    },
+    {
+     "q": "How do I download an IGTV video?",
+     "a": "Copy the link from Instagram (Share → Copy link), paste it into the box above, wait for the preview, then press Download MP4. The file saves to your Downloads folder."
+    },
+    {
+     "q": "Is there a length limit?",
+     "a": "No limit is imposed here. If Instagram stores the long video, the MP4 can be fetched. File sizes grow with length, and the preview shows the size before you download."
+    },
+    {
+     "q": "What quality will a long video have?",
+     "a": "The best file Instagram stored for that upload, shown with its real resolution and size. Instagram compresses every upload, so no tool can return the creator's original camera file."
+    },
+    {
+     "q": "Can I download IGTV videos from private accounts?",
+     "a": "No. Private accounts and login-only media cannot be fetched by any public tool. If a site promises private downloads, it is after your password — never type it there."
+    },
+    {
+     "q": "Where does a long video save on iPhone?",
+     "a": "Safari saves it to the Files app, in Downloads. Open the file, tap Share, then Save Video to move it into Photos. Large files need free space, so check storage first."
+    }
+   ]
+  },
+  "instagram-live-video-downloader": {
+   "title": "Instagram Live Video Downloader – Save Replays | DL Genie",
+   "meta": "Download Instagram live replays after the stream ends and save them as MP4. Paste the replay link and download free — ended lives only, no login.",
+   "h1": "Instagram Live Video Downloader",
+   "sub": "This Instagram live video downloader saves live replays after a stream ends. a live stream cannot be saved while it is still broadcasting — no tool can do that, whatever it claims. Once the host ends the live and posts the replay as a video, the replay is a regular public video, and it downloads here as an MP4 with sound.",
+   "hint": "Paste the link of an ended live posted as a video or Reel. Active streams return a clear message instead of a file.",
+   "navLabel": "Live Video Downloader",
+   "cardName": "Instagram Live Video Downloader",
+   "cardDesc": "Save ended live streams posted as replays. Active streams cannot be saved — stated plainly.",
+   "stepsH2": "How to use the Instagram live video downloader",
+   "stepsSub": "Three steps, under a minute, on phone or computer. No account and no app install at any point.",
+   "steps": [
+    {
+     "h": "Wait for the replay, then copy its link",
+     "p": "After the live ends, the host can share it as a video or Reel. Open that post, tap Share, and choose Copy link."
+    },
+    {
+     "h": "Paste the replay link",
+     "p": "Drop the link into the box above. The preview shows the replay's real resolution, size, and caption."
+    },
+    {
+     "h": "Save the MP4",
+     "p": "Press Download MP4. Long replays make large files, so the size label helps you plan the download."
+    }
+   ],
+   "featsH2": "What the Live Video Downloader gives you",
+   "featsSub": "Built for public media, honest about quality, and clear about the limits — the same rules on every tool here.",
+   "feats": [
+    {
+     "h": "Honest about active streams",
+     "p": "While a live is broadcasting there is no finished file to save. The tool says so plainly instead of spinning forever."
+    },
+    {
+     "h": "Replays as full MP4s",
+     "p": "Ended lives posted as videos save complete, with sound, at the best quality Instagram stores."
+    },
+    {
+     "h": "Size shown up front",
+     "p": "Live replays run long. The preview labels the real file size before you commit to the download."
+    },
+    {
+     "h": "No login, ever",
+     "p": "Your Instagram password is never asked for. Public replays need no account at all."
+    }
+   ],
+   "supported": [
+    {
+     "codes": [
+      "instagram.com/p/…"
+     ],
+     "joiner": "",
+     "desc": "Photo, video, or carousel post. Extra tracking text after the link is ignored."
+    },
+    {
+     "codes": [
+      "instagram.com/reel/…"
+     ],
+     "joiner": "",
+     "desc": "A Reel. Save the MP4, the cover image, or the audio."
+    },
+    {
+     "codes": [
+      "instagram.com/tv/…"
+     ],
+     "joiner": "",
+     "desc": "A long video from the IGTV era. Downloads like any other public video."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/name/…"
+     ],
+     "joiner": "",
+     "desc": "An active public Story. It disappears when Instagram removes it."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/highlights/…"
+     ],
+     "joiner": "",
+     "desc": "A pinned Highlight collection from a public account."
+    },
+    {
+     "codes": [
+      "instagram.com/name",
+      "name"
+     ],
+     "joiner": "or just",
+     "desc": "A public profile. The smart box reads the profile picture from the link or username."
+    },
+    {
+     "codes": [
+      "instagr.am/…",
+      "ig.me/…"
+     ],
+     "joiner": "and",
+     "desc": "Short links copied from the Instagram app work the same way."
+    }
+   ],
+   "limits": [
+    "Private accounts, close-friends Stories, and deleted posts cannot be fetched — by any public tool.",
+    "Quality stops at the best file Instagram stores. Nothing here upscales or invents a sharper copy.",
+    "Stories expire after 24 hours. When Instagram removes one, it is gone here too.",
+    "Instagram sometimes limits requests at busy times. A short wait and a retry usually clears it.",
+    "If the host does not post the replay, the live is gone once it ends. Only replays shared as public videos or Reels can be saved."
+   ],
+   "faqH2": "Questions about the Live Video Downloader",
+   "faqSub": "Straight answers, including the limits. Still stuck? The fixes guide walks through the common failures step by step.",
+   "faqs": [
+    {
+     "q": "Can I download an Instagram live while it is streaming?",
+     "a": "No — and no other tool can either. A broadcasting live has no finished file; Instagram serves it as a stream. Saving becomes possible only if the host posts the replay afterwards."
+    },
+    {
+     "q": "How do I save an Instagram live replay?",
+     "a": "After the live ends and the replay is posted as a video or Reel, copy that post's link, paste it into the box above, and download the MP4 from the preview."
+    },
+    {
+     "q": "What if the host does not post the replay?",
+     "a": "Then the live cannot be recovered. Instagram keeps no public copy of an unshared live, and screen-recording during the broadcast is the only capture route."
+    },
+    {
+     "q": "What quality will a live replay have?",
+     "a": "The best file Instagram stored for the replay post, labeled with its real resolution and size. Live replays are compressed like other uploads."
+    },
+    {
+     "q": "Can I save lives from private accounts?",
+     "a": "No. Private accounts and their replays stay behind the follow wall, unreachable to any public tool. If a site promises private access, it is after your password — never type it there."
+    },
+    {
+     "q": "Is saving a live replay free?",
+     "a": "Yes. Replay downloads are free, with no account and no watermark added to your file."
+    }
+   ]
+  },
+  "instagram-batch-downloader": {
+   "title": "Instagram Batch Downloader – 10 Links at Once | DL Genie",
+   "meta": "Batch download Instagram videos, Reels and photos — up to 10 links at once, saved as one ZIP. Paste your links and download everything free.",
+   "h1": "Instagram Batch Downloader",
+   "sub": "This Instagram batch downloader fetches up to 10 public links at once. fetch up to 10 public Instagram links in one run — Reels, photos, carousels, Stories, profiles. Each link gets its own row with status and retry, and one ZIP carries everything home in a folder per post.",
+   "hint": "Links and usernames both work. Each line is detected and fetched on its own.",
+   "navLabel": "Batch Downloader",
+   "cardName": "Instagram Batch Downloader",
+   "cardDesc": "Paste up to 10 links at once, fetch them together, and save everything in one ZIP with a folder per post.",
+   "stepsH2": "How to use the Instagram batch downloader",
+   "stepsSub": "Built for saving a set of posts at once — a creator's series, a carousel collection, or your own archive — without pasting links one by one.",
+   "steps": [
+    {
+     "h": "Paste up to 10 links",
+     "p": "One link per line. Reels, posts, carousels, Stories, Highlights, and usernames can mix freely."
+    },
+    {
+     "h": "Fetch them together",
+     "p": "Each link loads with its own preview, real resolution and size labels, and download buttons."
+    },
+    {
+     "h": "Save individually or as ZIP",
+     "p": "Take single files, or press Download All as ZIP to pack every fetched file into one archive, organized in a folder per post."
+    }
+   ],
+   "featsH2": "Why batch on the web",
+   "featsSub": "Batch saving usually hides inside paid apps. Here it runs in the browser, free, with the same honesty rules as every other tool.",
+   "feats": [
+    {
+     "h": "Ten links, one run",
+     "p": "Queue a handful of posts and fetch them together instead of repeating the paste-and-save loop."
+    },
+    {
+     "h": "One ZIP for everything",
+     "p": "All fetched files — including every carousel slide — pack into a single ZIP, organized in a folder per post."
+    },
+    {
+     "h": "Per-link status",
+     "p": "Each row reports success or the exact reason a link failed, so nothing fails silently."
+    },
+    {
+     "h": "Same public-only rules",
+     "p": "Private accounts and expired Stories fail openly with an explanation, never with a fake button."
+    }
+   ],
+   "supported": [
+    {
+     "codes": [
+      "instagram.com/p/…"
+     ],
+     "joiner": "",
+     "desc": "Photo, video, or carousel post. Extra tracking text after the link is ignored."
+    },
+    {
+     "codes": [
+      "instagram.com/reel/…"
+     ],
+     "joiner": "",
+     "desc": "A Reel. Save the MP4, the cover image, or the audio."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/name/…"
+     ],
+     "joiner": "",
+     "desc": "An active public Story. It disappears when Instagram removes it."
+    },
+    {
+     "codes": [
+      "instagram.com/stories/highlights/…"
+     ],
+     "joiner": "",
+     "desc": "A pinned Highlight collection from a public account."
+    },
+    {
+     "codes": [
+      "instagram.com/name",
+      "name"
+     ],
+     "joiner": "or just",
+     "desc": "A public profile. The smart box reads the profile picture from the link or username."
+    },
+    {
+     "codes": [
+      "instagr.am/…",
+      "ig.me/…"
+     ],
+     "joiner": "and",
+     "desc": "Short links copied from the Instagram app work the same way."
+    }
+   ],
+   "limits": [
+    "Private accounts, close-friends Stories, and deleted posts cannot be fetched — by any public tool.",
+    "Quality stops at the best file Instagram stores. Nothing here upscales or invents a sharper copy.",
+    "Stories expire after 24 hours. When Instagram removes one, it is gone here too.",
+    "Instagram sometimes limits requests at busy times. A short wait and a retry usually clears it."
+   ],
+   "faqH2": "Batch downloader questions",
+   "faqSub": "Limits, failures, and ZIP details — answered plainly.",
+   "faqs": [
+    {
+     "q": "How does the batch downloader work?",
+     "a": "Paste up to 10 Instagram links, one per line, and press Fetch All. Each link gets its own row showing its status, preview, size labels, and download buttons — a failed link can be retried on its own. When at least one link succeeds, Download All as ZIP packs every fetched file into one archive, organized in a folder per post."
+    },
+    {
+     "q": "Can I mix Reels, photos, and carousels in one batch?",
+     "a": "Yes. Each line is detected on its own, so a batch can hold Reels, photo posts, carousels, Stories, and profile links together. Carousel slides are all included in the ZIP."
+    },
+    {
+     "q": "Why is the batch limited to 10 links?",
+     "a": "Instagram limits how fast anonymous requests can run. Ten links per batch keeps every fetch reliable and quick; larger sets can run as a second batch right after."
+    },
+    {
+     "q": "What happens if one link fails?",
+     "a": "That row shows the reason — private account, expired Story, or Instagram limiting requests — while the other links still complete. Fix the failed link and run it again on its own."
+    },
+    {
+     "q": "Where does the ZIP get built?",
+     "a": "In your browser. Files pass from Instagram's servers to your device; the ZIP is assembled locally and nothing is stored on a server."
+    },
+    {
+     "q": "Is batch downloading free?",
+     "a": "Yes. Batch fetching and ZIP packing are free, with no account and no watermark added to any file."
+    }
+   ]
+  },
+  "instagram-caption-extractor": {
+   "title": "Instagram Caption Extractor – Copy Captions Free | DL Genie",
+   "meta": "Extract Instagram captions, hashtags and mentions from any public post or Reel. Copy the full caption text in one tap — free, fast, no login needed.",
+   "h1": "Instagram Caption Extractor",
+   "sub": "This Instagram caption extractor pulls the full caption from any public post or Reel. paste a public post or Reel link to pull its full caption text — with every hashtag and mention listed separately, ready to copy in one tap.",
+   "hint": "Paste a public post or Reel link. The caption, hashtags, and mentions appear ready to copy.",
+   "navLabel": "Caption Extractor",
+   "cardName": "Instagram Caption Extractor",
+   "cardDesc": "Pull the full caption, hashtags, and mentions from any public post or Reel, ready to copy.",
+   "stepsH2": "How to use the Instagram caption extractor",
+   "stepsSub": "Three steps, under a minute, on phone or computer. No account and no app install at any point.",
+   "steps": [
+    {
+     "h": "Copy the post link",
+     "p": "Open the post or Reel in Instagram, tap the share icon, and choose Copy link."
+    },
+    {
+     "h": "Paste and extract",
+     "p": "Paste the link above and press Extract. The caption appears exactly as the creator wrote it."
+    },
+    {
+     "h": "Copy what you need",
+     "p": "Copy the full caption, just the hashtags, just the mentions, or everything together."
+    }
+   ],
+   "featsH2": "What you get",
+   "featsSub": "The creator's words, organized for reuse — research, quoting, and planning your own posts.",
+   "feats": [
+    {
+     "h": "Full caption text",
+     "p": "The complete caption with emojis, line breaks, and spacing preserved exactly as published."
+    },
+    {
+     "h": "Hashtags separated",
+     "p": "Every hashtag pulled into its own list with a count — handy for research and reuse."
+    },
+    {
+     "h": "Mentions listed",
+     "p": "Tagged accounts collected in one place, each one tappable to copy on its own."
+    },
+    {
+     "h": "One-tap copy",
+     "p": "Copy the caption, the hashtags, the mentions, or all of it together — no manual selecting."
+    },
+    {
+     "h": "Character & word counts",
+     "p": "Length shown up front, so you can check limits before pasting into your own post."
+    },
+    {
+     "h": "Media one tap away",
+     "p": "Want the photo or video too? The post downloader saves the media from the same link."
+    }
+   ],
+   "supported": [
+    {
+     "codes": [
+      "instagram.com/p/…"
+     ],
+     "joiner": "",
+     "desc": "Photo, video, and carousel posts. The full caption comes back with hashtags and mentions separated."
+    },
+    {
+     "codes": [
+      "instagram.com/reel/…"
+     ],
+     "joiner": "",
+     "desc": "A Reel. Its caption, hashtags, and mentions extract the same way."
+    },
+    {
+     "codes": [
+      "instagr.am/…",
+      "ig.me/…"
+     ],
+     "joiner": "and",
+     "desc": "Short links copied from the Instagram app work the same way."
+    }
+   ],
+   "limits": [
+    "Private accounts' captions cannot be read — by any public tool.",
+    "Captions show the current published version. If a creator edits or deletes a caption, the new text is what appears.",
+    "Copying a caption for research or reference is fine; reposting someone's words as your own is not. Credit the creator when you reuse their text.",
+    "Instagram sometimes limits requests at busy times. A short wait and a retry usually clears it."
+   ],
+   "faqH2": "Caption questions, answered",
+   "faqSub": "Straight answers, including the limits.",
+   "faqs": [
+    {
+     "q": "Does the caption extractor work for Reels?",
+     "a": "Yes. Paste a Reel link and the caption, hashtags, and mentions come back exactly as the creator wrote them. Photo posts, carousels, and video posts work the same way."
+    },
+    {
+     "q": "Can I copy only the hashtags?",
+     "a": "Yes. Hashtags are listed separately with their own copy button, and the same goes for mentions. You can also copy the full caption, or everything together in one block."
+    },
+    {
+     "q": "Are emojis and line breaks preserved?",
+     "a": "Yes. The caption is shown exactly as published, with emojis, line breaks, and spacing intact. Character and word counts are shown so you can check length limits before reusing text."
+    },
+    {
+     "q": "Can it read captions from private accounts?",
+     "a": "No. Private captions are only visible to approved followers who are logged in, so no public tool can read them. Public posts and Reels work in full."
+    },
+    {
+     "q": "Do I need an Instagram account or a login?",
+     "a": "No. The extractor reads the same public data a logged-out visitor sees. Nothing is asked for, and no caption you extract is stored."
+    }
+   ]
+  }
+ },
+ "guides": {
+  "how-to-download-instagram-carousel-posts": {
+   "title": "How to Download Instagram Carousel Posts (2027) | DL Genie",
+   "meta": "Learn how to download Instagram carousel posts slide by slide or as one ZIP — photos and videos at full size, on phone or computer, free in 2027.",
+   "h1": "How to Download Instagram Carousel Posts",
+   "tag": "Carousels",
+   "cardTitle": "How to Download Instagram Carousel Posts",
+   "cardDesc": "Save every slide of a carousel post at full size, one by one or packed into a single ZIP.",
+   "faqs": [
+    {
+     "q": "How do I download all slides from a carousel?",
+     "a": "Paste the post link into the carousel downloader, wait for the slides to load, then press Download All (ZIP). Every slide arrives in one archive, in order."
+    },
+    {
+     "q": "Do video slides in a carousel keep their audio?",
+     "a": "Yes. Video slides download as MP4 files with their sound included."
+    },
+    {
+     "q": "Can I download just one slide?",
+     "a": "Yes. Each slide has its own download button, so you can save a single photo or clip and skip the rest."
+    },
+    {
+     "q": "Why do later slides look cropped?",
+     "a": "Instagram crops all carousel slides to the first slide's aspect ratio when the post is created. The stored files carry that crop, and downloads reflect it faithfully."
+    }
+   ]
+  },
+  "how-to-download-instagram-reels-on-iphone": {
+   "title": "How to Download Instagram Reels on iPhone (2027) | DL Genie",
+   "meta": "Download Instagram Reels on iPhone with Safari in 2027: copy the link, save the MP4 to Files, move it to Photos. Includes fixes for common iPhone issues.",
+   "h1": "How to Download Instagram Reels on iPhone",
+   "tag": "iPhone",
+   "cardTitle": "How to Download Instagram Reels on iPhone",
+   "cardDesc": "Copy the link, save the MP4 in Safari, move it from Files to Photos — plus fixes for the common iPhone hiccups.",
+   "faqs": [
+    {
+     "q": "Can I download Reels on iPhone without an app?",
+     "a": "Yes. Safari plus a browser downloader is enough — no App Store install and no Instagram login. The file saves to Files, then one share step moves it into Photos."
+    },
+    {
+     "q": "Where do downloaded Reels go on iPhone?",
+     "a": "Safari saves them to the Files app, in Downloads. Open the file, tap Share, then Save Video to move it into Photos."
+    },
+    {
+     "q": "Does the Reel keep its music?",
+     "a": "Yes. The MP4 includes the original soundtrack, and a separate button extracts the audio on its own when you only need the sound."
+    },
+    {
+     "q": "Why can't I download a Reel from a private account?",
+     "a": "Private media is only served to approved followers. Public tools cannot fetch it, and any site promising private downloads is after your password."
+    }
+   ]
+  },
+  "how-to-download-instagram-videos-without-watermark": {
+   "title": "Download Instagram Videos Without Watermark | DL Genie",
+   "meta": "Download Instagram videos and Reels without a watermark added — save the original stored file in HD. What no-watermark really means, explained simply.",
+   "h1": "How to Download Instagram Videos Without Watermark",
+   "tag": "Watermarks",
+   "cardTitle": "How to Download Instagram Videos Without a Watermark",
+   "cardDesc": "What \"no watermark\" really means, why some tools stamp logos, and how to get the clean stored file.",
+   "faqs": [
+    {
+     "q": "Do downloads from DL Genie have a watermark?",
+     "a": "No. Files save exactly as Instagram stored them, with no logo, URL, or stamp added, and no re-encoding pass."
+    },
+    {
+     "q": "Can you remove a watermark the creator put in the video?",
+     "a": "No, and that is deliberate. A creator's own mark is part of their work and their credit. Removing it would mean editing their content to strip attribution."
+    },
+    {
+     "q": "Why does Instagram's own download have a watermark?",
+     "a": "Instagram's built-in Reel download renders a share copy stamped with its branding and the creator's handle. Fetching the stored media file avoids that stamp, at the cost of the public-only rule."
+    },
+    {
+     "q": "Does watermark-free mean lower quality?",
+     "a": "No. The saved file is the stored file at its real resolution and size, shown before download. Nothing is shrunk to make room for branding."
+    }
+   ]
+  },
+  "how-to-save-instagram-photos-full-size": {
+   "title": "How to Save Instagram Photos at Full Size (2027) | DL Genie",
+   "meta": "Save Instagram photos at full size and original quality — the real image file, not a screenshot. Step-by-step for phone and computer, free in 2027.",
+   "h1": "How to Save Instagram Photos at Full Size",
+   "tag": "Photos",
+   "cardTitle": "How to Save Instagram Photos at Full Size",
+   "cardDesc": "Get the largest image Instagram stores instead of a screenshot, on phone or computer, with quality checks.",
+   "faqs": [
+    {
+     "q": "What is the largest size Instagram stores for photos?",
+     "a": "Most posts are stored at up to 1080 pixels on the long side: 1080 × 1080 for square, 1080 × 1350 for portrait, 1080 × 566 for landscape. Older posts may be stored smaller."
+    },
+    {
+     "q": "Is a downloaded photo better than a screenshot?",
+     "a": "Yes. The download is the stored image file at full frame and stored dimensions. A screenshot is limited by your screen and adds interface edges and extra compression."
+    },
+    {
+     "q": "Can I download every photo in a carousel at full size?",
+     "a": "Yes. Each slide downloads at its stored size, individually or together as a ZIP."
+    },
+    {
+     "q": "Why is my downloaded photo smaller than 1080 pixels?",
+     "a": "The creator uploaded a smaller image, or the post predates larger storage sizes. The size label before download shows the real dimensions of the stored file."
+    }
+   ]
+  },
+  "how-to-save-instagram-reels-as-mp3": {
+   "title": "How to Save Instagram Reels as MP3 Audio (2027) | DL Genie",
+   "meta": "Convert Instagram Reels to MP3 and save only the audio. How in-browser extraction works, what quality to expect, and where the MP3 file saves.",
+   "h1": "How to Save Instagram Reels as MP3 (Audio Only)",
+   "tag": "Audio",
+   "cardTitle": "How to Save Instagram Reels as MP3",
+   "cardDesc": "Extract the soundtrack from a Reel or video, understand WAV versus MP3, and use the audio the right way.",
+   "faqs": [
+    {
+     "q": "How do I save a Reel's audio as MP3?",
+     "a": "Paste the Reel link into the audio downloader and press Download Audio. The soundtrack extracts in your browser as a WAV file at full quality; convert to MP3 in any editor or free converter if you need the smaller format."
+    },
+    {
+     "q": "Why does the audio save as WAV, not MP3?",
+     "a": "WAV is lossless and reliable in every browser, while in-browser MP3 encoding is slow and inconsistent. Renaming files without real encoding would be dishonest. WAV plays everywhere and converts easily."
+    },
+    {
+     "q": "Where does the audio file save?",
+     "a": "Downloads on Android and computers; Files → Downloads on iPhone. Audio does not go to Photos — editors import it from Files."
+    },
+    {
+     "q": "Can I use extracted audio in my own videos?",
+     "a": "Only with the rights holder's permission. Reel music is usually licensed for Instagram use only; publishing it elsewhere can draw copyright claims."
+    }
+   ]
+  },
+  "how-to-view-instagram-stories-without-account": {
+   "title": "View Instagram Stories Without an Account (2027) | DL Genie",
+   "meta": "Watch Instagram Stories without an account or login using a public story viewer. What anonymous viewing means, what stays private, and how to save Stories.",
+   "h1": "How to View Instagram Stories Without an Account",
+   "tag": "Stories",
+   "cardTitle": "How to View Instagram Stories Without an Account",
+   "cardDesc": "What watching public Stories without logging in really means, what stays private, and how Highlights differ.",
+   "faqs": [
+    {
+     "q": "Can I really watch Stories with no Instagram account?",
+     "a": "Yes, for public accounts. Paste the Story link into the viewer and it plays in your browser. No sign-up and no Instagram login are involved."
+    },
+    {
+     "q": "Will the account owner know I watched?",
+     "a": "Your name is not added to their viewer list, because watching here does not use your Instagram account. That is the honest extent of anonymous viewing."
+    },
+    {
+     "q": "Can I view private or close-friends Stories?",
+     "a": "No. Private and close-friends Stories are served only to approved followers. No public tool can reach them."
+    },
+    {
+     "q": "Why did a Story link stop working?",
+     "a": "Stories expire after 24 hours. Once Instagram deletes the file, no tool can fetch it. Highlights last until the account removes them."
+    }
+   ]
+  },
+  "instagram-downloader-not-working-fixes": {
+   "title": "Instagram Downloader Not Working? 8 Fixes (2027) | DL Genie",
+   "meta": "Instagram downloader not working? Fix failed downloads fast: private accounts, broken links, expired Stories, rate limits and iPhone save problems.",
+   "h1": "Instagram Downloader Not Working? 8 Fixes That Help",
+   "tag": "Fixes",
+   "cardTitle": "Instagram Downloader Not Working? Fixes That Help",
+   "cardDesc": "Private accounts, expired Stories, rate limits, and broken links — each failure explained with the fix that works.",
+   "faqs": [
+    {
+     "q": "Why does every link from one account fail?",
+     "a": "That account is almost certainly private. Private media is served only to approved, logged-in followers, so public tools receive nothing. There is no workaround."
+    },
+    {
+     "q": "Why did a working link stop working?",
+     "a": "The post was deleted, the Story's 24 hours expired, or the account went private. All three remove the file from public reach permanently."
+    },
+    {
+     "q": "How long should I wait after a rate-limit refusal?",
+     "a": "A few minutes usually clears it. Retrying immediately and repeatedly extends the limit, so one patient retry beats five fast ones."
+    },
+    {
+     "q": "My download finished but I cannot find the file. Where is it?",
+     "a": "On iPhone: Files → Downloads, then Share → Save Video to reach Photos. On Android: the Downloads folder. On computers: the browser's download list shows the exact location."
+    }
+   ]
+  },
+  "instagram-video-quality-explained": {
+   "title": "Instagram Video Quality: 720p vs 1080p HD (2027) | DL Genie",
+   "meta": "Instagram video quality explained: what 720p, 1080p and HD really mean, why downloads look soft, and how to get the sharpest file Instagram stores.",
+   "h1": "Instagram Video Quality Explained: 720p, 1080p and HD",
+   "tag": "Quality",
+   "cardTitle": "Instagram Video Quality Explained: 720p, 1080p and HD",
+   "cardDesc": "What 720p, 1080p, HD and so-called 4K mean for Instagram files, and how to upload sharper video.",
+   "faqs": [
+    {
+     "q": "Can I download Instagram videos in 4K?",
+     "a": "No — Instagram does not store 4K versions of Reels or feed videos for public playback. The largest stored file is the ceiling, and sites promising 4K are relabeling smaller files."
+    },
+    {
+     "q": "What resolution are downloaded Reels?",
+     "a": "Typically 1080 × 1920. The result labels show the real resolution and size of the stored file before you download."
+    },
+    {
+     "q": "Why does my download look worse than the app?",
+     "a": "It should not — the download is the same stored file the app plays. On a bigger screen the same pixels stretch further, which reads as softness. Busy scenes also compress harder."
+    },
+    {
+     "q": "How do I upload sharper Reels?",
+     "a": "Export at 1080 × 1920 with a bitrate around 8–12 Mbps, upload over Wi-Fi with high-quality uploads enabled, and always upload from your original edit rather than a re-downloaded copy."
+    }
+   ]
+  }
+ },
+ "pages": {
+  "how-it-works": {
+   "title": "How the Instagram Downloader Works | DL Genie",
+   "meta": "How the DL Genie Instagram downloader works: how media is fetched, why quality stops at Instagram's stored file, and why private accounts never work.",
+   "h1": "How the Instagram Downloader Works",
+   "faqs": [
+    {
+     "q": "Does DL Genie store the files I download?",
+     "a": "No. The media file travels from Instagram's servers to your browser. A short-lived memory cache speeds up repeat lookups of the same link, and it holds links, not your files."
+    },
+    {
+     "q": "Why can't private accounts work?",
+     "a": "Private media is only served to approved followers who are logged in. A public tool has no login and no approval, so Instagram simply never sends the file. Any site claiming otherwise is trying to steal passwords."
+    },
+    {
+     "q": "Why do fetches sometimes fail?",
+     "a": "Instagram limits how many anonymous requests it answers. At busy moments it refuses some, and the honest response is a clear message and a retry after a short wait — not a fake progress bar."
+    },
+    {
+     "q": "Where do the resolution and size labels come from?",
+     "a": "From the real file: dimensions published with the media, and the file size reported by Instagram's servers. Labels describe the stored file exactly, with no rounding up."
+    }
+   ],
+   "privateCallout": "Want the full picture? The [private posts explainer](/instagram-private-posts/) covers what works instead and how to spot password-stealing scam sites.",
+   "body": "This page explains how the Instagram downloader works: what happens between pasting a link and saving the file, and where the honest limits are.\n\n## How the Instagram downloader works, step by step\n\nThis page explains how the Instagram downloader works: what happens between pasting a link and saving the file, and where the honest limits are."
+  },
+  "about": {
+   "title": "About DL Genie – Free Instagram Downloader | DL Genie",
+   "meta": "About DL Genie, the free Instagram downloader with honest HD quality labels, batch downloads and no login. Learn how it works and its limits.",
+   "h1": "About DL Genie",
+   "faqs": [],
+   "body": "This page is about DL Genie: a free, public-links-only Instagram downloader built to save media at the true quality Instagram stores.\n\n## About DL Genie: what this tool is\n\nThis page is about DL Genie: a free, public-links-only Instagram downloader built to save media at the true quality Instagram stores."
+  },
+  "contact": {
+   "title": "Contact DL Genie – Support & Feedback | DL Genie",
+   "meta": "Contact DL Genie for Instagram downloader help and feedback at support@dlgenie.com, or send copyright notices to dmca@dlgenie.com. We reply by email.",
+   "h1": "Contact DL Genie",
+   "faqs": [],
+   "body": "The fastest way to contact DL Genie is the form below or email. We read every message and reply to support questions as quickly as we can.\n\n## Ways to contact DL Genie\n\nThe fastest way to contact DL Genie is the form below or email. We read every message and reply to support questions as quickly as we can."
+  },
+  "privacy-policy": {
+   "title": "Privacy Policy – DL Genie Instagram Downloader | DL Genie",
+   "meta": "DL Genie privacy policy: no login, no stored files, no download history. Instagram links are used only to fetch public media you request.",
+   "h1": "Privacy Policy",
+   "faqs": [],
+   "body": "This privacy policy explains, in plain language, what DL Genie collects, what it never collects, and the choices you have.\n\n## How this privacy policy applies\n\nThis privacy policy explains, in plain language, what DL Genie collects, what it never collects, and the choices you have."
+  },
+  "terms": {
+   "title": "DL Genie Terms of Use – Instagram Downloader | DL Genie",
+   "meta": "DL Genie terms of use: download public Instagram media for personal, permitted use only and respect creator rights. Not affiliated with Meta.",
+   "h1": "Terms of Use",
+   "faqs": [],
+   "body": "These terms of use govern your use of DL Genie. By using the site you agree to them; if you do not agree, please do not use the service.\n\n## Accepting these terms of use\n\nThese terms of use govern your use of DL Genie. By using the site you agree to them; if you do not agree, please do not use the service."
+  },
+  "dmca": {
+   "title": "DMCA & Copyright Policy | DL Genie",
+   "meta": "DL Genie DMCA and copyright policy: no Instagram media is hosted here. Creators can send copyright notices to dmca@dlgenie.com for review.",
+   "h1": "DMCA & Copyright",
+   "faqs": [],
+   "body": "This page explains how DL Genie handles DMCA and copyright requests, including how rights holders can contact us about content.\n\n## Filing a DMCA notice\n\nThis page explains how DL Genie handles DMCA and copyright requests, including how rights holders can contact us about content."
+  },
+  "instagram-private-posts": {
+   "title": "Private Instagram Downloader – The Honest Truth | DL Genie",
+   "meta": "Can you download private Instagram posts? No public tool can — here is why, what works instead, and how to spot password-stealing private downloader scams.",
+   "h1": "Private Instagram Downloader: The Honest Answer",
+   "cardTitle": "Private Instagram Posts: The Honest Answer",
+   "cardDesc": "Why no tool can download private posts, what works instead, and how to spot password-stealing scam sites.",
+   "cardTag": "Privacy",
+   "faqs": [
+    {
+     "q": "Can any website download private Instagram posts?",
+     "a": "No. Private media is only served to approved followers who are logged in. A public tool has no login and no approval, so Instagram never sends the file. Any site claiming otherwise is after your password or your money."
+    },
+    {
+     "q": "What about private story viewers and 'private profile viewer' apps?",
+     "a": "They cannot work either, for the same reason: Instagram checks the login and the follower approval before sending anything. Apps promising to unlock private profiles are a classic phishing pattern."
+    },
+    {
+     "q": "I follow the account. Can I save their private posts?",
+     "a": "If you follow them and are logged in, you can view their posts in the Instagram app. Downloading is still the creator's choice — ask them to share the original file, or use Instagram's own save and share features inside the app."
+    },
+    {
+     "q": "How do I download my own private posts?",
+     "a": "Use Instagram's Download Your Information tool in Settings. It exports your own photos, videos, and captions — including posts on a private account — straight from Instagram."
+    },
+    {
+     "q": "A site asked for my Instagram password to view a private account. Is that legit?",
+     "a": "Never. No legitimate downloader needs your password. A password request is phishing: the site collects logins to hijack accounts. Close the tab and change your password if you already entered it anywhere."
+    },
+    {
+     "q": "Someone sent me a link to a private post. Why does it fail?",
+     "a": "The link works only inside a logged-in account that follows the creator. Public tools see the same login wall a logged-out visitor sees, so the fetch stops there."
+    }
+   ],
+   "body": "Instagram private posts belong to accounts that chose to limit their audience. DL Genie works with public links only, and this page explains why private content stays out of reach.\n\n## Instagram private posts: what stays private\n\nInstagram private posts belong to accounts that chose to limit their audience. DL Genie works with public links only, and this page explains why private content stays out of reach."
+  }
+ },
+ "alts": {
+  "tool:instagram-video-downloader": "Video Downloader illustration — phone saving public Instagram media",
+  "tool:instagram-reels-downloader": "Reels Downloader illustration — phone saving public Instagram media",
+  "tool:instagram-photo-downloader": "Photo Downloader illustration — phone saving public Instagram media",
+  "tool:instagram-carousel-downloader": "Carousel Downloader illustration — phone saving public Instagram media",
+  "tool:instagram-post-downloader": "Post Downloader illustration — phone saving public Instagram media",
+  "tool:instagram-story-downloader": "Story Downloader illustration — phone saving public Instagram media",
+  "tool:instagram-highlight-downloader": "Highlight Downloader illustration — phone saving public Instagram media",
+  "tool:instagram-story-viewer": "Story Viewer illustration — phone saving public Instagram media",
+  "tool:instagram-highlights-viewer": "Highlights Viewer illustration — phone saving public Instagram media",
+  "tool:instagram-profile-downloader": "Profile Downloader illustration — phone saving public Instagram media",
+  "tool:instagram-dp-downloader": "DP Downloader illustration — phone saving public Instagram media",
+  "tool:instagram-audio-downloader": "Audio Downloader illustration — phone saving public Instagram media",
+  "tool:instagram-thumbnail-downloader": "Thumbnail Downloader illustration — phone saving public Instagram media",
+  "tool:instagram-hd-video-downloader": "HD Video Downloader illustration — phone saving public Instagram media",
+  "tool:instagram-igtv-downloader": "IGTV Downloader illustration — phone saving public Instagram media",
+  "tool:instagram-live-video-downloader": "Live Video Downloader illustration — phone saving public Instagram media",
+  "tool:instagram-batch-downloader": "Batch Downloader illustration — phone saving public Instagram media",
+  "guide:how-to-download-instagram-carousel-posts": "Illustration for the guide: How to Download Instagram Carousel Posts",
+  "guide:how-to-download-instagram-reels-on-iphone": "Illustration for the guide: How to Download Instagram Reels on iPhone",
+  "guide:how-to-download-instagram-videos-without-watermark": "Illustration for the guide: How to Download Instagram Videos Without a Watermark",
+  "guide:how-to-save-instagram-photos-full-size": "Illustration for the guide: How to Save Instagram Photos at Full Size",
+  "guide:how-to-save-instagram-reels-as-mp3": "Illustration for the guide: How to Save Instagram Reels as MP3",
+  "guide:how-to-view-instagram-stories-without-account": "Illustration for the guide: How to View Instagram Stories Without an Account",
+  "guide:instagram-downloader-not-working-fixes": "Illustration for the guide: Instagram Downloader Not Working? Fixes That Help",
+  "guide:instagram-video-quality-explained": "Illustration for the guide: Instagram Video Quality Explained: 720p, 1080p and HD",
+  "post:instagram-reels-downloader-guide": "Illustration of saving an Instagram Reel to a phone",
+  "post:why-instagram-videos-lose-quality": "Illustration comparing Instagram video quality levels",
+  "post:save-every-slide-instagram-carousel": "Illustration of Instagram carousel slides being saved",
+  "stepsDiagram": "Three steps: copy the Instagram link, paste it, download the file",
+  "qualityDiagram": "Diagram comparing 640, 720 HD, and 1080 HD video quality",
+  "tool:instagram-caption-extractor": "Instagram caption extractor pulling hashtags and mentions from a post",
+  "page:instagram-private-posts": "A locked Instagram profile illustrating private account privacy"
+ },
+ "errors": {
+  "INVALID_URL": "That does not look like a supported Instagram link or username. Use a post, Reel, Story, Highlight, or profile link copied from Instagram.",
+  "NOT_FOUND": "That post was not found. It may have been deleted, or the link is incomplete — copy the full link from Instagram and try again.",
+  "PROFILE_NOT_FOUND": "That profile was not found. Check the username and try again.",
+  "RATE_LIMITED": "Instagram is limiting requests right now. Wait a minute and try again — the link itself is fine.",
+  "LOGIN_WALL": "Instagram asked for a login instead of showing that media. That happens with private accounts (private media cannot be fetched by any public tool) and sometimes when Instagram limits anonymous requests. If the account is public, wait a minute and try again.",
+  "PARSE_FAILED": "That link could not be fetched. Check that the account is public and the post is still online, then try again.",
+  "UPSTREAM_ERROR": "The connection to Instagram failed. Wait a few seconds and try again.",
+  "STORY_GONE": "That Story could not be fetched. It may have expired (Stories last 24 hours), belong to a private account, or Instagram refused the request.",
+  "HIGHLIGHT_GONE": "That Highlight could not be fetched. It may belong to a private account, or Instagram refused the request.",
+  "NETWORK_ERROR": "Could not reach the download service. Check your connection, then try again.",
+  "TIMEOUT": "That took too long — Instagram is answering slowly right now. Try again in a moment.",
+  "SERVICE_ERROR": "The download service did not respond properly. Wait a minute and try again."
+ },
+ "v8": {
+  "stepConnecting": "Connecting to Instagram…",
+  "stepFetching": "Fetching your file…",
+  "stepFetchingFiles": "Fetching your files…",
+  "stepVerifying": "Verifying quality…",
+  "stepBuilding": "Building your ZIP…",
+  "stepExtracting": "Extracting audio…",
+  "stepReencoding": "Re-encoding to {q}…",
+  "stepReady": "Your download is ready",
+  "saveFile": "Save file",
+  "cancel": "Cancel",
+  "cancelled": "Download cancelled. Your result is still here — tap Download to try again.",
+  "close": "Close",
+  "savedNote": "Saved to your device. The button above saves it again any time.",
+  "progressOf": "{r} of {t}",
+  "downloadedSoFar": "Downloaded {r} so far",
+  "fileOf": "File {n} of {t}",
+  "buildingPct": "Building ZIP — {p}%",
+  "errVerify": "The downloaded file did not pass its integrity check. Fetch the post again and retry.",
+  "errGeneric": "Something went wrong while preparing the file. Try again.",
+  "largeFileNote": "This file is large, so it saves directly from Instagram's servers.",
+  "tipPrefix": "Tip:",
+  "tips": [
+   "Batch saves up to 10 links at once.",
+   "Reels can also be saved as MP3 from the Audio tool.",
+   "The quality picker saves the exact file Instagram stores — no fake 4K.",
+   "Paste a username to browse a profile's latest posts."
+  ],
+  "alsoTry": "Also try:",
+  "sugMp3": "Save as MP3",
+  "sugBatch": "Batch-download up to 10 links",
+  "sugCaption": "Extract the caption & hashtags",
+  "sugStoryViewer": "Watch Stories in the viewer",
+  "sugReels": "Download Reels",
+  "sugPhoto": "Download photos at full size",
+  "sugProfile": "Browse a profile's posts",
+  "postToolName": "Instagram Post Downloader",
+  "followers": "followers",
+  "postsLabel": "posts",
+  "verified": "Verified account",
+  "hasStory": "Has an active Story",
+  "latestPosts": "Latest posts",
+  "tapPostHint": "Tap a post to download its media.",
+  "showingLatest": "Showing the {n} latest posts Instagram shares with public tools.",
+  "showingLatest12": "Showing the latest 12 posts. Tap any post to save its media.",
+  "loadMore": "Load more posts",
+  "loadMoreFail": "More posts could not be loaded. The posts above are the latest Instagram shares publicly.",
+  "privateNote": "This account is private, so its posts cannot be shown. The profile picture above is the public part.",
+  "noPostsNote": "No public posts came back for this profile. The profile picture above still downloads.",
+  "dpSmallNote": "Instagram only shares profile pictures at 150 × 150 publicly — this is the largest public size.",
+  "loadingPost": "Loading post…",
+  "waiting": "Waiting…",
+  "filesReady": "{n} files ready",
+  "retryRow": "Retry this link",
+  "batchNote": "Highest quality saved. Use the ZIP to take everything at once.",
+  "batchSummary": "{ok} of {t} links saved",
+  "batchFailed": "{n} failed: {codes}",
+  "captionTitle": "Caption",
+  "hashtags": "Hashtags",
+  "mentions": "Mentions",
+  "copyHashtags": "Copy hashtags",
+  "copyMentions": "Copy mentions",
+  "copyAll": "Copy all",
+  "charsWords": "{c} characters · {w} words",
+  "noCaption": "This post has no caption.",
+  "captionMediaNote": "Want the photo or video too? Save the media with the",
+  "smallerTitle": "Smaller file",
+  "smallerNote": "Re-encoded in your browser from the original. Quality drops; the original above stays untouched.",
+  "smallerBtn": "{q} · smaller file",
+  "reencodeUnsupported": "This browser cannot re-encode video. The original download above still works.",
+  "reencodeNoAudio": "No audio track could be carried over, so this copy is silent.",
+  "reencodedBadge": "Re-encoded in your browser",
+  "pasteBlocked": "Clipboard access was blocked. Tap the box and paste with Ctrl+V (or long-press → Paste)."
+ }
+}
