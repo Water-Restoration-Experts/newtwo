@@ -1,0 +1,5 @@
+# No path redirects needed — every page already lives at its clean URL.
+# The www -> apex redirect is handled in the Cloudflare dashboard
+# (Rules -> Redirect Rules), not here: Pages _redirects only accepts
+# relative paths, and the dashboard rule covers the whole domain.
+# See README.md, "Go-live DNS" step 6.

@@ -1,0 +1,50 @@
+# DL Genie
+
+> Free Instagram downloader for public media. Paste a public Instagram link or username to save videos, Reels, photos, carousels, Stories, Highlights, profile pictures, thumbnails, and audio — with true quality labels (1080 HD / 720 / 640 where stored), no login, no watermark added. Public links only; private accounts cannot be fetched. English-language site.
+
+## Tools
+
+- [Instagram Video Downloader](https://dlgenie.com/instagram-video-downloader/): Save feed videos and long clips as MP4 with sound, at the best quality Instagram stores.
+- [Instagram Reels Downloader](https://dlgenie.com/instagram-reels-downloader/): Save public Reels as vertical MP4, grab the cover image, or pull the audio out.
+- [Instagram Photo Downloader](https://dlgenie.com/instagram-photo-downloader/): Save public photos at the largest size Instagram stores — no screenshot, no cropping.
+- [Instagram Carousel Downloader](https://dlgenie.com/instagram-carousel-downloader/): Save every slide of a carousel post, one by one or packed into a single ZIP.
+- [Instagram Post Downloader](https://dlgenie.com/instagram-post-downloader/): Download any public post: photo, video, or carousel, from a single link.
+- [Instagram Story Downloader](https://dlgenie.com/instagram-story-downloader/): Save public Stories while they are still online, before the 24 hours run out.
+- [Instagram Highlight Downloader](https://dlgenie.com/instagram-highlight-downloader/): Save the photos and videos pinned in a public Highlight collection.
+- [Instagram Story Viewer](https://dlgenie.com/instagram-story-viewer/): Watch public Stories and Highlights in the browser, then save the ones you need.
+- [Instagram Highlights Viewer](https://dlgenie.com/instagram-highlights-viewer/): Watch public Highlights in the browser, then save the items you need.
+- [Instagram Profile Downloader](https://dlgenie.com/instagram-profile-downloader/): Get the profile picture of a public account and jump to tools for its posts.
+- [Instagram DP Downloader](https://dlgenie.com/instagram-dp-downloader/): See and save the profile picture of any public Instagram account, with real dimensions shown.
+- [Instagram Audio Downloader](https://dlgenie.com/instagram-audio-downloader/): Pull the soundtrack out of a Reel or video and save the audio on its own.
+- [Instagram Thumbnail Downloader](https://dlgenie.com/instagram-thumbnail-downloader/): Save the cover image of a video or Reel at full size for thumbnails and edits.
+- [Instagram HD Video Downloader](https://dlgenie.com/instagram-hd-video-downloader/): Get the highest stored resolution with honest labels — real dimensions, no fake 4K claims.
+- [Instagram IGTV Downloader](https://dlgenie.com/instagram-igtv-downloader/): Save IGTV and long-form videos from old /tv/ links at full stored quality.
+- [Instagram Live Video Downloader](https://dlgenie.com/instagram-live-video-downloader/): Save ended live streams posted as replays. Active streams cannot be saved — stated plainly.
+- [Instagram Batch Downloader](https://dlgenie.com/instagram-batch-downloader/): Paste up to 10 links at once, fetch them together, and save everything in one ZIP with a folder per post.
+- [Instagram Caption Extractor](https://dlgenie.com/instagram-caption-extractor/): Pull the full caption, hashtags, and mentions from any public post or Reel, ready to copy.
+
+## Guides
+
+- [How to Download Instagram Reels on iPhone](https://dlgenie.com/guides/how-to-download-instagram-reels-on-iphone/): Copy the link, save the MP4 in Safari, move it from Files to Photos — plus fixes for the common iPhone hiccups.
+- [How to Save Instagram Photos at Full Size](https://dlgenie.com/guides/how-to-save-instagram-photos-full-size/): Get the largest image Instagram stores instead of a screenshot, on phone or computer, with quality checks.
+- [How to View Instagram Stories Without an Account](https://dlgenie.com/guides/how-to-view-instagram-stories-without-account/): What watching public Stories without logging in really means, what stays private, and how Highlights differ.
+- [Instagram Video Quality Explained: 720p, 1080p and HD](https://dlgenie.com/guides/instagram-video-quality-explained/): What 720p, 1080p, HD and so-called 4K mean for Instagram files, and how to upload sharper video.
+- [How to Download Instagram Carousel Posts](https://dlgenie.com/guides/how-to-download-instagram-carousel-posts/): Save every slide of a carousel post at full size, one by one or packed into a single ZIP.
+- [How to Save Instagram Reels as MP3](https://dlgenie.com/guides/how-to-save-instagram-reels-as-mp3/): Extract the soundtrack from a Reel or video, understand WAV versus MP3, and use the audio the right way.
+- [How to Download Instagram Videos Without a Watermark](https://dlgenie.com/guides/how-to-download-instagram-videos-without-watermark/): What "no watermark" really means, why some tools stamp logos, and how to get the clean stored file.
+- [Instagram Downloader Not Working? Fixes That Help](https://dlgenie.com/guides/instagram-downloader-not-working-fixes/): Private accounts, expired Stories, rate limits, and broken links — each failure explained with the fix that works.
+
+## Blog
+
+- [Instagram Carousel Downloader Guide: Save Every Slide](https://dlgenie.com/blog/save-every-slide-instagram-carousel/): Save every slide of an Instagram carousel post at full size — photos and videos, one by one or as a ZIP. Step-by-step guide with quality tips.
+- [Why Instagram Videos Lose Quality — and How to Keep Them in HD](https://dlgenie.com/blog/why-instagram-videos-lose-quality/): Why do Instagram videos lose quality? Compression explained, what 1080p/720p really mean, and how to download and upload Instagram video in HD.
+- [Instagram Reels Downloader Guide: Save Reels in HD (2027)](https://dlgenie.com/blog/instagram-reels-downloader-guide/): The complete Instagram Reels downloader guide for 2027: copy the link, choose 1080 HD, 720 or 640 quality, and save the MP4 or MP3 free — no login.
+
+## Key pages
+
+- [How It Works](https://dlgenie.com/how-it-works/): how the downloader works and its honest limits.
+- [Private Instagram Posts](https://dlgenie.com/instagram-private-posts/): why private posts cannot be downloaded, what works instead, and scam warnings.
+- [About](https://dlgenie.com/about/): about DL Genie and responsible use.
+- [Privacy Policy](https://dlgenie.com/privacy-policy/)
+- [Terms](https://dlgenie.com/terms/)
+- [DMCA](https://dlgenie.com/dmca/)

@@ -1,0 +1,15 @@
+# DL Genie — Cloudflare Workers configuration (v12, English only).
+# Deploys through the Workers Git flow: build command `node build.mjs`
+# (generates all pages, sitemap.xml, rss.xml), deploy command
+# `npx wrangler deploy`. The Worker (worker.js) routes /api/* to the engine
+# and serves the static site from this directory.
+name = "dlgenie"
+main = "worker.js"
+compatibility_date = "2026-12-16"
+
+[assets]
+directory = "."
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
